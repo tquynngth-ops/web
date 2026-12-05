@@ -1,0 +1,6 @@
+{
+  "name": "Cẩm Nang Du Lịch Di Sản Việt",
+  "description": "Nền tảng cẩm nang chuyên khảo, bản đồ tương tác di sản văn hóa, đỉnh non thiêng và kỳ quan biển đảo Việt Nam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,961 @@
+<!DOCTYPE html><html lang="vi"><svg class="inline-defs-container" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"></svg><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><title>TerraVenture - Nature &amp; Exploration Travel Platform</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-primary-fixed-variant":"#274e3d","on-primary-container":"#86af99","on-secondary":"#ffffff","on-error":"#ffffff","surface-container-low":"#f7f4e1","surface-container":"#f1eedb","surface-container-lowest":"#ffffff","on-secondary-fixed-variant":"#862201","on-tertiary-fixed-variant":"#6f3800","inverse-surface":"#313124","primary-fixed":"#c1ecd4","error-container":"#ffdad6","secondary-container":"#fe7952","tertiary-fixed":"#ffdcc4","outline-variant":"#c1c8c2","on-error-container":"#93000a","outline":"#717973","surface-bright":"#fdfae7","background":"#fdfae7","on-secondary-fixed":"#3b0900","primary-container":"#1b4332","tertiary":"#3f1d00","secondary-fixed":"#ffdbd1","inverse-on-surface":"#f4f1de","surface-container-highest":"#e6e3d0","inverse-primary":"#a5d0b9","on-surface":"#1c1c11","on-background":"#1c1c11","surface-dim":"#dddbc8","primary-fixed-dim":"#a5d0b9","secondary-fixed-dim":"#ffb5a0","surface-container-high":"#ece9d6","surface":"#fdfae7","surface-variant":"#e6e3d0","on-primary-fixed":"#002114","on-primary":"#ffffff","on-tertiary":"#ffffff","on-surface-variant":"#414844","primary":"#012d1d","secondary":"#a73918","tertiary-container":"#5f2f00","tertiary-fixed-dim":"#ffb780","surface-tint":"#3f6653","on-tertiary-fixed":"#2f1400","on-tertiary-container":"#e39454","error":"#ba1a1a","on-secondary-container":"#6c1900"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-2xl":"4rem","gutter-mobile":"1rem","space-md":"1rem",gutter:"1.5rem","space-xl":"2.5rem","space-xs":"0.25rem","space-sm":"0.5rem","margin-mobile":"1.25rem","space-lg":"1.5rem",margin:"2.5rem"},fontFamily:{"display-lg-mobile":["Outfit"],"body-md":["Inter"],"headline-xl-mobile":["Outfit"],"label-lg":["Outfit"],"headline-md":["Outfit"],"headline-sm":["Outfit"],"display-lg":["Outfit"],"body-lg":["Inter"],"body-sm":["Inter"],"headline-lg":["Outfit"],"label-sm":["Outfit"],"headline-xl":["Outfit"],"label-md":["Outfit"],"headline-lg-mobile":["Outfit"]},fontSize:{"display-lg-mobile":["38px",{lineHeight:"44px",letterSpacing:"-0.01em",fontWeight:"700"}],"body-md":["15px",{lineHeight:"22px",fontWeight:"400"}],"headline-xl-mobile":["30px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"600"}],"label-lg":["14px",{lineHeight:"18px",letterSpacing:"0.02em",fontWeight:"600"}],"headline-md":["22px",{lineHeight:"28px",fontWeight:"600"}],"headline-sm":["18px",{lineHeight:"24px",fontWeight:"600"}],"display-lg":["56px",{lineHeight:"64px",letterSpacing:"-0.02em",fontWeight:"700"}],"body-lg":["18px",{lineHeight:"28px",fontWeight:"400"}],"body-sm":["13px",{lineHeight:"18px",fontWeight:"400"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.01em",fontWeight:"600"}],"label-sm":["10px",{lineHeight:"14px",letterSpacing:"0.06em",fontWeight:"700"}],"headline-xl":["40px",{lineHeight:"48px",letterSpacing:"-0.015em",fontWeight:"600"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.04em",fontWeight:"600"}],"headline-lg-mobile":["24px",{lineHeight:"30px",letterSpacing:"0",fontWeight:"600"}]}}}};</script></head><body class="bg-background text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(27,43,33,0.06)]"><div class="h-20 w-full max-w-[1440px] mx-auto px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-xl"><a class="flex items-center gap-space-sm group" data-path="trang-chu" href="#"><img alt="Cẩm Nang Du Lịch Di Sản Việt Logo" class="h-8 w-auto object-contain transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGYxQfNEHSlFlDtaHdA-88iLjgddI2SBSTkfNg8eGlxzPUPbfhapU7HSy8C7R7uNgXXNIfUX29vL-pgWhTH7VLYtmOAM6RXg351ffrpdQMapbyo_SZIrPteoJQT0ZNMM_r3jPGXrWgWI8HyOSORZ-PHUftzgpX3XUmNnCDBEaABziHkrAZ36vEH0o9Ncr8I1gQr3MJl_pr5eVKQ23H_hN5fqHNioQqRn5yjQXdU22dtXMEHAUmgXVlNZvv6fJrCthhAw"><span class="font-headline-md text-headline-md text-primary tracking-tight">Cẩm Nang Du Lịch Di Sản Việt</span></a><nav class="hidden xl:flex items-center gap-space-xs p-1" data-active-classes="bg-primary-container text-on-primary font-label-lg text-label-lg rounded-lg"><a class="px-space-md py-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors rounded-lg" data-path="trang-chu" href="#">Trang chủ</a><a class="px-space-md py-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors rounded-lg" data-path="dia-diem" href="#">Địa điểm</a><a class="px-space-md py-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors rounded-lg" data-path="trai-nghiem" href="#">Trải nghiệm</a><a class="px-space-md py-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors rounded-lg" data-path="len-ke-hoach" href="#">Lên kế hoạch</a><a class="px-space-md py-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors rounded-lg" data-path="tin-tuc-su-kien" href="#">Tin tức &amp; Sự kiện</a></nav></div><div class="flex items-center gap-space-md"><button class="hidden md:flex items-center gap-space-sm px-space-md py-2.5 bg-surface-container-low rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" type="button"><span class="material-symbols-outlined text-outline text-[20px]">search</span><span class="font-body-sm text-body-sm text-outline">Tìm điểm đến...</span><kbd class="hidden lg:inline-block px-1.5 py-0.5 font-label-sm text-label-sm bg-surface-container-highest text-on-surface-variant rounded">⌘K</kbd></button><div class="hidden sm:flex items-center gap-1.5 px-space-sm py-2 text-on-surface-variant hover:text-on-surface cursor-pointer rounded-lg hover:bg-surface-container-low transition-colors"><span class="material-symbols-outlined text-[18px]">language</span><span class="font-label-md text-label-md">VN / VND</span></div><a class="inline-flex items-center justify-center px-space-lg py-2.5 bg-secondary text-on-secondary font-label-lg text-label-lg rounded-lg shadow-sm hover:brightness-110 active:scale-[0.99] transition-all" data-path="len-ke-hoach" href="#">Lên lịch trình</a><div class="relative flex items-center pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-fixed" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBsPd6dClF0mFaWr28TseK-0Zs-a2KysZtbKMNHeMSS_Hsz6MZ9bL3JcWR-RL1WpGUPf-DZOa4J_E9EFpA-4p0FaKHzQ6MONyZ-3tYZkMxiaqNT0BpGL1oruhwai5IPzPWH1y-A3QBKLZ4l7gRQhbkBpVu3rducYA_JBzshqOl5VE7WAVyNtNEB7IBJaRG31mYuw9wbMVzDnCTWzYWbEtRiRKxRduW21lP_W59UYs3uYB3FAgkB2l7"></div></div></div></header><main class="w-full pt-20 bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Visual Banner & Narrative Hook -->
+<section class="relative w-full overflow-hidden bg-primary text-on-primary">
+<div class="absolute inset-0 opacity-20 pointer-events-none mix-blend-overlay">
+<svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+<filter id="noiseFilter">
+<feTurbulence baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" type="fractalNoise"></feTurbulence>
+</filter>
+<rect filter="url(#noiseFilter)" height="100%" width="100%"></rect>
+</svg>
+</div>
+<!-- Ambient organic gradient blobs -->
+<div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-secondary-container/20 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-24 left-1/4 w-80 h-80 rounded-full bg-primary-fixed/15 blur-3xl pointer-events-none"></div>
+<div class="w-full max-w-[1440px] mx-auto px-margin py-space-2xl relative z-10">
+<div class="flex flex-col lg:flex-row items-start lg:items-end justify-between gap-space-xl">
+<div class="max-w-3xl space-y-space-md">
+<div class="inline-flex items-center gap-space-xs px-3 py-1 rounded-full bg-surface-container-lowest/10 text-primary-fixed backdrop-blur-md">
+<span class="material-symbols-outlined text-[18px]">explore</span>
+<span class="font-label-md text-label-md tracking-wider uppercase">Di Sản Việt Wild &amp; Cultural Immersion</span>
+</div>
+<h1 class="font-display-lg text-display-lg tracking-tight text-surface-container-lowest">
+            Trải Nghiệm Đỉnh Cao Giữa Đất Trời &amp; Văn Hóa Bản Địa
+          </h1>
+<p class="font-body-lg text-body-lg text-inverse-primary/90 max-w-2xl leading-relaxed">
+            Hòa quyện tinh hoa rừng thẳm, phong vị ẩm thực bếp lửa truyền đời cùng những hải trình khám phá vượt khỏi lối mòn thông thường.
+          </p>
+</div>
+<!-- Quick Experience Telemetry Bar -->
+<div class="grid grid-cols-3 gap-space-sm bg-surface-container-lowest/10 backdrop-blur-md p-space-md rounded-xl text-surface-container-lowest self-stretch lg:self-auto min-w-[320px]">
+<div class="flex flex-col"><span class="font-headline-lg text-headline-lg text-secondary-fixed">38+</span><span class="font-label-sm text-label-sm text-outline-variant uppercase">Trải nghiệm tuyển chọn</span></div>
+<div class="flex flex-col">
+<span class="font-headline-lg text-headline-lg text-primary-fixed">100%</span>
+<span class="font-label-sm text-label-sm text-outline-variant uppercase">Di Sản Việt Wild &amp; Cultural Immersion</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-lg text-headline-lg text-tertiary-fixed">0 Độc hại</span>
+<span class="font-label-sm text-label-sm text-outline-variant uppercase">Di Sản Việt Wild &amp; Cultural Immersion</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Filter & Category Tabs Nav -->
+<section class="sticky top-20 z-40 bg-surface/95 backdrop-blur-md shadow-sm">
+<div class="w-full max-w-[1440px] mx-auto px-margin">
+<div class="flex items-center justify-between gap-space-md overflow-x-auto py-space-sm scrollbar-none" id="categoryNavContainer">
+<div aria-label="Danh mục trải nghiệm" class="flex items-center gap-space-xs min-w-max" role="tablist">
+<button aria-selected="true" class="tab-trigger active flex items-center gap-space-xs px-space-md py-2.5 rounded-lg font-label-lg text-label-lg transition-all bg-primary-container text-on-primary shadow-sm" data-tab-target="am-thuc" role="tab" type="button">
+<span class="material-symbols-outlined text-[20px]">outdoor_grill</span>
+<span class="">1. Ẩm thực vùng miền</span>
+</button>
+<button aria-selected="false" class="tab-trigger flex items-center gap-space-xs px-space-md py-2.5 rounded-lg font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container" data-tab-target="van-hoa" role="tab" type="button">
+<span class="material-symbols-outlined text-[20px]">theater_comedy</span>
+<span class="">2. Văn hóa &amp; Hoạt động</span>
+</button>
+<button aria-selected="false" class="tab-trigger flex items-center gap-space-xs px-space-md py-2.5 rounded-lg font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container" data-tab-target="thien-nhien" role="tab" type="button">
+<span class="material-symbols-outlined text-[20px]">forest</span>
+<span class="">3. Thiên nhiên thuần khiết</span>
+</button>
+<button aria-selected="false" class="tab-trigger flex items-center gap-space-xs px-space-md py-2.5 rounded-lg font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container" data-tab-target="mao-hiem" role="tab" type="button">
+<span class="material-symbols-outlined text-[20px]">kayaking</span>
+<span class="">4. Cuộc phiêu lưu &amp; Mạo hiểm</span>
+</button>
+<button aria-selected="false" class="tab-trigger flex items-center gap-space-xs px-space-md py-2.5 rounded-lg font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container" data-tab-target="wellness" role="tab" type="button">
+<span class="material-symbols-outlined text-[20px]">self_improvement</span>
+<span class="">5. Sức khỏe &amp; Wellness</span>
+</button>
+</div>
+<!-- Utility Counter Indicator -->
+<div class="hidden xl:flex items-center gap-space-sm pl-space-md text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span class="">Bảo hiểm thám hiểm đi kèm</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Tabs Workspace -->
+<div class="w-full max-w-[1440px] mx-auto px-margin py-space-xl">
+<!-- ========================================== -->
+<!-- TAB 1: ẨM THỰC VÙNG MIỀN                  -->
+<!-- ========================================== -->
+<div class="tab-content flex flex-col gap-space-xl" id="am-thuc">
+<!-- Section Editorial Intro -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md bg-surface-container-low p-space-lg rounded-xl">
+<div class="space-y-space-xs max-w-2xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Hương vị nguyên bản từ bếp củi lửa</span>
+<h2 class="font-headline-xl text-headline-xl text-primary">Ẩm Thực Vùng Miền &amp; Thu Hoạch Hoang Dã</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Thưởng thức nghệ thuật ẩm thực đậm chất sơn cước được chế biến từ gia vị hoang dã như mắc khén, hạt dổi và nguồn nguyên liệu hữu cơ tự nhiên tươi sạch.
+          </p>
+</div>
+<div class="flex items-center gap-2 text-on-surface font-label-md text-label-md bg-surface-container-lowest px-space-md py-2 rounded-lg shadow-sm"><span class="material-symbols-outlined text-secondary text-[20px]">explore</span><span class="">9 Tuyến Trải Nghiệm &amp; Khám Phá Đặc Tuyển</span></div>
+</div>
+<!-- Grid Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<!-- Item 1.1 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Traditional dried buffalo meat hung over a smoky indigenous hearth in Northwest Vietnam mountains, rustic wooden textures, warm amber firelight, close-up artisan food preparation photography with natural rich earthy tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7xMme7in2gkymKRwnnvQ8xqtuUUw4C-SO9cCA_jTHUqEzqDh0N4fccCZA1WKtZ2Ygf8sM8_IbVOJfS8WXVdlViCoIO53nnqUiQQwlJhKBZxW6yn0a2jCudo7v5s8calik7ie0who7GSEtUmF1xKOc2SdDVlGMUfEaRNSSd1PaCYysL9G6v_2qKL8YLTsm1C9iHkvOACnNIn2Ejcv31mNijO7UvlmU81kazm7OPFjO3ctMTJUVBR4y">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Tây Bắc</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nửa ngày</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md">
+<div class="space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Thịt trâu gác bếp khói củi nhãn</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Trực tiếp cùng nghệ nhân Thái Đen tẩm ướp thịt bắp tươi với mắc khén, hạt dổi rừng và xông khói chậm trên giàn gác bếp 48 tiếng.</p>
+<div class="space-y-space-xs pt-space-xs">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-outline">fitness_center</span>
+<span class="">Thể lực: <strong>Nhẹ nhàng (Cấp 1/5)</strong></span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-outline">inventory_2</span>
+<span class="">Thiết bị: Găng tay bếp, hộp hút chân không mang về</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between border-t-0 bg-surface-container-low -mx-space-lg -mb-space-lg p-space-md">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">650.000 đ</span>
+</div>
+<button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+<!-- Item 1.2 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Traditional grilled Pa Pinh Top stream fish folded in bamboo clamp roasting over charcoal outdoor stream camp, herbs lemongrass aroma, lush jungle backdrop in sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA25-ZbKEpr8BwvoCaTbOkYlIB5_vNEAA1beK9B_-ClBQUCZirDDm1IGPK7yieKb_NaPFo_TiYd5Vg_HG_2k-Fl9EnQ3UWUhQQ89954f62mvY20CDEhm0jqd3d2VvQ4NtM1tSZdx72Rg12Kbt6Do_UgqZI-TdqqcJ9_u9yRZS82nyjnNTdhL5OoAHfUKJo-R7nIWsZQ6FFuOH5aO3iT7hX84gxnSLtg7f7mJdnXl8quWKaBjyvxXE2c">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Bản Lìm Mông</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nửa ngày</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md">
+<div class="space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Cá suối nướng Pa Pỉnh Tộp</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Đánh bắt cá suối đá tự nhiên, mổ sống lưng nhồi rau thơm rừng, gập đôi kẹp thanh tre tươi nướng giòn trên than hoa cạnh bờ suối trong vắt.</p>
+<div class="space-y-space-xs pt-space-xs">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-outline">fitness_center</span>
+<span class="">Thể lực: <strong>Trung bình (Cấp 2/5)</strong></span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-outline">inventory_2</span>
+<span class="">Thiết bị: Cần câu tay, kẹp tre dã ngoại, tạp dề</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between bg-surface-container-low -mx-space-lg -mb-space-lg p-space-md">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">790.000 đ</span>
+</div>
+<button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+<!-- Item 1.3 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Highland corn wine distillery in earthen jars with natural herbal yeast, misty stone mountain village porch, copper distillation pot emitting gentle steam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKjR6XM2Xrd1rlzAUZ7tmCT68FHqk8W6Do0mRiiQph2IteaiGmgj0u9Dt2JwT9DSFvg7zBzKmb3DTDQz8VYKrF4TDEToJBxulCuNvanR798itrW31-uFVdIbL2Sxa8Jgf8uAF6slvgV1N4p0zjgjHIbSJx1U5qSRVL3pHM2xD40gNVm4w6AAxiaBMR35qfl139WBTA5Oqcw54mBioFV61j_sUd13FzTfUVRjKQeaMSSDW2yr6YMEwx">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Đồng Văn</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nửa ngày</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md">
+<div class="space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Rượu ngô men lá cổ truyền Na Hang</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Khám phá quy trình ủ men từ 20 loại thảo mộc rừng, ngô bung đá vôi và nếm thử từng giọt rượu nguyên chất ngay tại chõ cất truyền thống.</p>
+<div class="space-y-space-xs pt-space-xs">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-outline">fitness_center</span>
+<span class="">Thể lực: <strong>Nhẹ nhàng (Cấp 1/5)</strong></span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-outline">inventory_2</span>
+<span class="">Thiết bị: Bình nếm rượu tre mini, hũ gốm lưu niệm</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between bg-surface-container-low -mx-space-lg -mb-space-lg p-space-md">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">550.000 đ</span>
+</div>
+<button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+<!-- Item 1.4 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Night camping campfire barbecue banquet in alpine pine meadow, cast iron skillets sizzling, glowing embers under starry night sky, cozy atmospheric wilderness lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV1VKC8Rz6QXvPzd5TwEedZQfliG1h31VKk6g95JHb5H3cmhHAWLHRW4nxQn1O9TshcmziwJ-JD_Q3fMdjhjzLSG3OrACsnhVJr2aywj2KCc6jTuIqY5D_bFiprM7UwgRB4bk-kEtIXwyAu5oHSE1p9BFJqxvAIKvgZBdlxmJ0WRPKTabwKIiQXOkzEpRslMtaHKzZb6ulllqZ_uVl2O8Jtha8SOgbR5v78TGjgXo1sC1pXGBNmkJV">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Măng Đen</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-secondary text-on-secondary">2N1Đ</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md">
+<div class="space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Tiệc nướng lửa trại dã ngoại thảo nguyên</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Đêm dạ tiệc quanh lửa bập bùng với sườn heo đen bản, gà nướng cơm lam ống nứa, trà quế ấm nồng giữa tiết trời se lạnh cao nguyên ngút ngàn.</p>
+<div class="space-y-space-xs pt-space-xs">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-outline">fitness_center</span>
+<span class="">Thể lực: <strong>Vừa phải (Cấp 2/5)</strong></span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-outline">inventory_2</span>
+<span class="">Thiết bị: Lều glamping 4 mùa, túi ngủ ấm, đèn bão vintage</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between bg-surface-container-low -mx-space-lg -mb-space-lg p-space-md">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">1.850.000 đ</span>
+</div>
+<button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+<!-- Item 1.5 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group md:col-span-2 lg:col-span-1">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Visitors harvesting organic highland plums and wild persimmons in misty mountain orchard terrace, baskets filled with fresh fruits, morning dew glistening, bright natural tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOBdD0iGhTDX2hPfJNir88WWAgrWu9x3heFqnlPnNOQBWEwnN2Tnjgqgc3k1z5lKZdNvoZT_JB8Ib6SfGuzdP5Sj67xad8x7EEUnlhPaXhvbpDf5YBoH9FTx9eAIoivLh-94mR_GOzgBKVnEj7drVDBuHiz7qL0SFcfKHxXYfFwJCIgvTGvB7l4FhZV8TigEqyjNcD63TJA99t0aFFHptPjNhp9iVy1DkupBdKmW1d15ngN4eUHq8K">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Mộc Châu</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nguyên ngày</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md">
+<div class="space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Thu hái nông sản sạch &amp; ẩm thực tại vườn</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Khoác gùi tre tự tay hái mận tam hoa, đào rơm, măng lay tươi non và tự chế biến mâm cơm dã chiến cùng bà con dân tộc bản xứ.</p>
+<div class="space-y-space-xs pt-space-xs">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-outline">fitness_center</span>
+<span class="">Thể lực: <strong>Dẻo dai (Cấp 2/5)</strong></span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-outline">inventory_2</span>
+<span class="">Thiết bị: Gùi tre thổ cẩm, dao hái chuyên dụng, ủng làm vườn</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between bg-surface-container-low -mx-space-lg -mb-space-lg p-space-md">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">920.000 đ</span>
+</div>
+<button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group"><div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container"><img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Sea of clouds at Lảo Thẩn peak Y Tý sunrise mountain trekking" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCISrJYohhWOhOPLBHwabodMhD3eWt_SNoUgYXhVck59NOxK28_DwkE-eZGskitO6fa4TnBGBdU_XHcaUwqR0XW0iW1BR-tx-mcvc5WDh88X_2NeZYvqTQ-Izqc0XqOy7a4guFTHqepe-Dxuvrp9RG58DCrrBXYaOanIiP6ADnGGZFfPsJStaR-o7zOqC3RBmLI14GYjkKTyw0i3_SY2myfZBXRqz_4MfbkL6wqYvF6PDidOQW7bYC-"><span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Y Tý - Lào Cai</span><span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-secondary text-on-secondary">2N1Đ</span></div><div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md"><div class="space-y-space-sm"><h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Chinh Phục Đại Đỉnh Lảo Thẩn - Săn Mây Y Tý</h3><p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Hành trình đón biển mây bồng bềnh cuộn trôi qua chóp núi nóc nhà Y Tý, trải nghiệm cắm trại ngắm dải ngân hà giữa khí trời se lạnh.</p><div class="space-y-space-xs pt-space-xs"><div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm"><span class="material-symbols-outlined text-[18px] text-outline">fitness_center</span><span class="">Thể lực: <strong>Vừa phải (Cấp 2/5)</strong></span></div><div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm"><span class="material-symbols-outlined text-[18px] text-outline">inventory_2</span><span class="">Thiết bị: Gậy trekking, lều bông giữ ấm</span></div></div></div><div class="pt-space-sm flex items-center justify-between bg-surface-container-low -mx-space-lg -mb-space-lg p-space-md"><div><span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span><span class="font-headline-sm text-headline-sm text-secondary">1.650.000 đ</span></div><button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm" type="button">Đặt chỗ ngay</button></div></div></article><article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group"><div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container"><img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Stand up paddleboarding SUP through lush green Tra Su cajuput forest Mekong Delta" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtwlFlyRWW3aw-Dkb3wAvx7sTG4XBAyBYAnvMYFKRo_3DbWVcdwka-j9sZybsBWRerfBgfy7GTUWbmpdGFSgpBp1Lihg1JiGez8NfX2BBG3Ni-IogLnmNWZoDnP8cXwpvrrt37HPzBJ7kp7o5x9sWyN7C-HdwCMpCN8gUdOgL27KR7y8ywuETNI6V6jxZwmOBMaVVBTzYJqteLhSA7TNftfve1I8Pu_RpU-Qrvd2Hhfo-hEwmQwcty"><span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">An Giang</span><span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nửa ngày</span></div><div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md"><div class="space-y-space-sm"><h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Chèo SUP Xuyên Rừng Tràm Trà Sư &amp; Mùa Nước Nổi</h3><p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Lướt ván SUP êm ả trên thảm bèo cám xanh mướt, len lỏi giữa rừng tràm rợp bóng và đàn chim nước chao liệng trong ánh hoàng hôn Tây Nam Bộ.</p><div class="space-y-space-xs pt-space-xs"><div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm"><span class="material-symbols-outlined text-[18px] text-outline">fitness_center</span><span class="">Thể lực: <strong>Nhẹ nhàng (Cấp 1/5)</strong></span></div><div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm"><span class="material-symbols-outlined text-[18px] text-outline">inventory_2</span><span class="">Thiết bị: Áo phao chuyên dụng, túi chống nước</span></div></div></div><div class="pt-space-sm flex items-center justify-between bg-surface-container-low -mx-space-lg -mb-space-lg p-space-md"><div><span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span><span class="font-headline-sm text-headline-sm text-secondary">580.000 đ</span></div><button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm" type="button">Đặt chỗ ngay</button></div></div></article><article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group"><div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container"><img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Snorkeling and traditional round basket boat in Son Tra peninsula Da Nang crystal clear waters" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjYbaENlmL-HOyI-T4Aq0HRwEQSKfpF47vBxS41PmE24vZezjONB1HmQSeVSZ3_9cBcSMzCDEz-5xSLUf_sebCB-Yt_K-QsccZc6BR792tPAHRHZCoFHoGajWzlE9rsyZly8dYhR-yggn-2cWXSn_L0j0VepNtFMD-gLfrIgAR9khYoOKuBjdzXnO8BycLDNu2a6iFqTHVLK4DHRCFOEmdHBYXXpgN0aYdquH_3EooZfPgesbR3oMv"><span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Đà Nẵng</span><span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nửa ngày</span></div><div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md"><div class="space-y-space-sm"><h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Lặn Biển Ngắm San Hô Cổ Bán Đảo Sơn Trà &amp; Thuyền Thúng</h3><p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Trải nghiệm chèo thuyền thúng truyền thống ra bãi nồm, lặn ngắm rạn san hô sừng hươu rực rỡ và các đàn cá thia rạn bơi lội sát ghềnh đá.</p><div class="space-y-space-xs pt-space-xs"><div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm"><span class="material-symbols-outlined text-[18px] text-outline">fitness_center</span><span class="">Thể lực: <strong>Vừa phải (Cấp 2/5)</strong></span></div><div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm"><span class="material-symbols-outlined text-[18px] text-outline">inventory_2</span><span class="">Thiết bị: Kính lặn, ống thở, chân vịt</span></div></div></div><div class="pt-space-sm flex items-center justify-between bg-surface-container-low -mx-space-lg -mb-space-lg p-space-md"><div><span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span><span class="font-headline-sm text-headline-sm text-secondary">890.000 đ</span></div><button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm" type="button">Đặt chỗ ngay</button></div></div></article><article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group"><div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container"><img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Wild waterfall canyon Hang Cop camping and natural hot springs in Lam Dong forest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEUrupJwhNS2q3F-vfaGzkaUG2uAPFD5th3sVsYgaPEUu4ZTFClCnPku9t2UF6ijUaltiIDA75m-r0mdDTbfHDcOQtVN3v2t4L4-rDLLUvdvPJYXmPVdhhDHjuUkXrk9P5tm52Ibemj985d5Yj8k9IExG7jt47fj_d0Ws0EY_C23wshPe8A7sQmxh5JK6mhN1yQAZoybVfUo5LxVMlDKgjF6RFPUuP-PIfGZFkpfZLa-Vb23FQtRqj"><span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Lâm Đồng</span><span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-secondary text-on-secondary">2N1Đ</span></div><div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md"><div class="space-y-space-sm"><h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Thám Hiểm Hệ Thống Thác Hang Cọp &amp; Cắm Trại Suối Nước Nóng</h3><p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Băng qua rừng thông già hoang sơ, vượt ghềnh thác thác Hang Cọp ba tầng kỳ vĩ và thư giãn ngâm chân tại mó nước khoáng ấm tự nhiên giữa rừng sâu.</p><div class="space-y-space-xs pt-space-xs"><div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm"><span class="material-symbols-outlined text-[18px] text-outline">fitness_center</span><span class="">Thể lực: <strong>Dẻo dai (Cấp 3/5)</strong></span></div><div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm"><span class="material-symbols-outlined text-[18px] text-outline">inventory_2</span><span class="">Thiết bị: Đèn pin chống nước, võng dù dã ngoại</span></div></div></div><div class="pt-space-sm flex items-center justify-between bg-surface-container-low -mx-space-lg -mb-space-lg p-space-md"><div><span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span><span class="font-headline-sm text-headline-sm text-secondary">1.250.000 đ</span></div><button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm" type="button">Đặt chỗ ngay</button></div></div></article></div>
+</div>
+<!-- ========================================== -->
+<!-- TAB 2: VĂN HÓA & HOẠT ĐỘNG                 -->
+<!-- ========================================== -->
+<div class="tab-content hidden flex-col gap-space-xl" id="van-hoa">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md bg-surface-container-low p-space-lg rounded-xl">
+<div class="space-y-space-xs max-w-2xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Dấu ấn di sản ngàn năm truyền tích</span>
+<h2 class="font-headline-xl text-headline-xl text-primary">Văn Hóa Bản Địa &amp; Nghi Thức Thiêng</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Lắng nghe tiếng thở của các nghi lễ cổ sơ, nhịp cồng chiêng ngân vang bên bếp nhà rông và những hoa văn thổ cẩm kể câu chuyện vũ trụ.
+          </p>
+</div>
+<div class="flex items-center gap-2 text-on-surface font-label-md text-label-md bg-surface-container-lowest px-space-md py-2 rounded-lg shadow-sm"><span class="material-symbols-outlined text-secondary text-[20px]">groups</span><span class="">6 Trải Nghiệm Giao Lưu Chiều Sâu</span></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<!-- Item 2.1 -->
+<article class="flex flex-col sm:flex-row bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative sm:w-2/5 aspect-[4/3] sm:aspect-auto overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Pa Then ethnic fire dancing ritual at night, barefoot shaman leaping across bright burning red charcoal embers, spiritual atmosphere with sparks flying" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVLIHgl1AEVPSKfcI4vMhJ9YCVcHZ8i2S61mvWGNDZX836U8mFh-GyUeSa6mAj3zP69JdWq343KxKWUzJeihjIsYyywkabElbyA--0QkkfNm04_G5WB1Tz4etA581k--3sOQuRSD6nSkGKdXzmGDWL_H9_M3huY0plbSVmdMAwp16qObukK_9TmAmBJ8tMGhDFTHhkSuy7YOu7qZRKRo4Vx-eYmynsJrfoLtP-laEFBlyf_locA10g">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Hà Giang</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-sm sm:w-3/5">
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/10 text-primary font-bold">Nửa ngày (Đêm linh thiêng)</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Cấp 1/5</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Lễ hội nhảy lửa Pà Thẻn huyền bí</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Chứng kiến nghi thức xuất thần tâm linh độc nhất vô nhị khi các chàng trai Pà Thẻn nhảy múa chân trần trên đống than hoa đỏ rực trong tiếng gõ pàn dơ trầm đục.</p>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm pt-1">
+<span class="material-symbols-outlined text-[18px] text-outline">local_mall</span>
+<span class="">Cung cấp: Ghế ngồi danh dự, trang phục cúng tế mô phỏng</span>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">880.000 đ</span>
+</div>
+<button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+<!-- Item 2.2 -->
+<article class="flex flex-col sm:flex-row bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative sm:w-2/5 aspect-[4/3] sm:aspect-auto overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Vibrant mountain highland ethnic weekend market Bac Ha with colorful skirts, horses, woven bags, warm morning mist and smiling ethnic elders trading" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBpxMDKvRUD6oE8vcV6lrcM4_35xPM0Y3adUsvkgpulUqjGfgc7hZUFERzFPqLU_UyGF7BDGg7B2rqXHN8Xy19BRCmcpyykWmm9vnJumiSCO8x-ELiBj77BbNsMwzUNcIxijSYjdnLiclpUXZGpDdySasJl7GndAZUpjkAbfgi_cbZXyDuj2AsxBfPXGyRpdM_kTD5ersP-gMb97FIEp49NfCGYCCcsYJIRgUM4EAN7llxtR7Mvlcq">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Bắc Hà</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-sm sm:w-3/5">
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/10 text-primary font-bold">Nguyên ngày</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Cấp 2/5</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Chợ phiên vùng cao &amp; Văn hóa ngực váy</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Lạc giữa không gian sống động của tiếng khèn gọi bạn, chảo thắng cố nghi ngút khói và những câu chuyện trao đổi hàng hóa nguyên sơ chưa nhuốm màu thương mại.</p>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm pt-1">
+<span class="material-symbols-outlined text-[18px] text-outline">local_mall</span>
+<span class="">Cung cấp: Hướng dẫn viên bản địa nói tiếng H'Mông, gùi đeo tay</span>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">620.000 đ</span>
+</div>
+<button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+<!-- Item 2.3 -->
+<article class="flex flex-col sm:flex-row bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative sm:w-2/5 aspect-[4/3] sm:aspect-auto overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Hmong woman hands patiently guiding apprentice on traditional wooden loom, indigo dyed linen textiles, beeswax batik patterns, sunbeam in rustic wooden attic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVTRYl9mgskF7t87Mx3ZhpCma4oO4if-CFwpkmPf34LCpQX2pnbzqbyymo3o4aFWlSYdOOM5utjASGszbxeTpzUs9VEfkeadVaBUxAxT5vuwksSDQtBtBc7jl-ge4mUDhttb5y9LcTuloTLtsUKO6QdxjADKxCrzNSWvy2i0eGQoS8ZkhsW2tspTOxBxhFwMB48bDaycXdMBSxnV2mR4khvZBpypo_CQb2JnGU02iZPQXTKiarPVqt">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Lũng Tám</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-sm sm:w-3/5">
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/10 text-primary font-bold">Nửa ngày</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Cấp 1/5</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Học dệt lanh &amp; vẽ sáp ong cùng người Mông</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tước sợi lanh tự nhiên, nhuộm chàm cổ truyền và dùng bút đồng vẽ hoa văn bằng sáp ong nóng chảy dưới sự kèm cặp tận tình của các mẹ H'Mông Hoa.</p>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm pt-1">
+<span class="material-symbols-outlined text-[18px] text-outline">local_mall</span>
+<span class="">Cung cấp: Khung dệt mini, bút vẽ sáp đồng, khăn thổ cẩm thành phẩm</span>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">750.000 đ</span>
+</div>
+<button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+<!-- Item 2.4 -->
+<article class="flex flex-col sm:flex-row bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative sm:w-2/5 aspect-[4/3] sm:aspect-auto overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Central Highlands gong performance around bonfire at traditional Rong communal house, Gia Rai elders playing bronze gongs in ethnic attire under twilight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXF3AbKjaHjQr4ramdVf31Iko9_Cus-U7uvd1AFdiRf38s4zYh6SVgaO41JVCt-OKMZYOz4FveidQryTwRAEz1WZLxKt9zsDLbQ4NMq4u2cxTOUsNWKU-He68Xn7_qmApJoR3IttoRwviEQPtSLXxvYbclQXengmRJie46r-Meqv-FtsP40yB_WjJiQsA4oTesQd6MvGmuyOrwK_D1e9UenQ9zY0XVlmoy7aHnBWJ4cvFy76UIhLWn">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Gia Lai</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-sm sm:w-3/5">
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/10 text-primary font-bold">2N1Đ</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Cấp 2/5</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Giao lưu Không gian Cồng Chiêng Tây Nguyên</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Lưu trú tại làng cổ Bahnar, lắng nghe âm vang đại ngàn bên ché rượu cần, khiêu vũ xoang cộng đồng và chuyện trò cùng già làng dưới mái nhà rông sừng sững.</p>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm pt-1">
+<span class="material-symbols-outlined text-[18px] text-outline">local_mall</span>
+<span class="">Cung cấp: Homestay nhà sàn mộc, ché rượu cần gia truyền, áo thổ cẩm</span>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">1.950.000 đ</span>
+</div>
+<button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+<article class="flex flex-col sm:flex-row bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group"><div class="relative sm:w-2/5 aspect-[4/3] sm:aspect-auto overflow-hidden bg-surface-container"><img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Artisan shaping ceramic vase on traditional potter wheel in ancient Bat Trang pottery village, natural terracotta clay textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVTRYl9mgskF7t87Mx3ZhpCma4oO4if-CFwpkmPf34LCpQX2pnbzqbyymo3o4aFWlSYdOOM5utjASGszbxeTpzUs9VEfkeadVaBUxAxT5vuwksSDQtBtBc7jl-ge4mUDhttb5y9LcTuloTLtsUKO6QdxjADKxCrzNSWvy2i0eGQoS8ZkhsW2tspTOxBxhFwMB48bDaycXdMBSxnV2mR4khvZBpypo_CQb2JnGU02iZPQXTKiarPVqt"><span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Bát Tràng</span></div><div class="flex flex-col flex-1 p-space-lg justify-between gap-space-sm sm:w-3/5"><div class="space-y-space-xs"><div class="flex items-center justify-between"><span class="px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/10 text-primary font-bold">Nửa ngày</span><span class="font-label-sm text-label-sm text-secondary font-semibold">Cấp 1/5</span></div><h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Làm gốm Bát Tràng men rạn cổ truyền</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Tự tay chuốt đất sét sông Hồng trên bàn xoay thủ công, tráng men rạn gia truyền và nung trong lò củi truyền thống cùng nghệ nhân ưu tú.</p><div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm pt-1"><span class="material-symbols-outlined text-[18px] text-outline">local_mall</span><span class="">Cung cấp: Bàn xoay, tạp dề gốm, đóng gói nung gửi tận nhà</span></div></div><div class="pt-space-sm flex items-center justify-between"><div><span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span><span class="font-headline-sm text-headline-sm text-secondary">490.000 đ</span></div><button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm" type="button">Đặt chỗ ngay</button></div></div></article><article class="flex flex-col sm:flex-row bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group"><div class="relative sm:w-2/5 aspect-[4/3] sm:aspect-auto overflow-hidden bg-surface-container"><img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Traditional Don Ca Tai Tu musical performance on wooden sampan river boat at night in Mekong Delta, acoustic moon lute and singer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXF3AbKjaHjQr4ramdVf31Iko9_Cus-U7uvd1AFdiRf38s4zYh6SVgaO41JVCt-OKMZYOz4FveidQryTwRAEz1WZLxKt9zsDLbQ4NMq4u2cxTOUsNWKU-He68Xn7_qmApJoR3IttoRwviEQPtSLXxvYbclQXengmRJie46r-Meqv-FtsP40yB_WjJiQsA4oTesQd6MvGmuyOrwK_D1e9UenQ9zY0XVlmoy7aHnBWJ4cvFy76UIhLWn"><span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Cần Thơ</span></div><div class="flex flex-col flex-1 p-space-lg justify-between gap-space-sm sm:w-3/5"><div class="space-y-space-xs"><div class="flex items-center justify-between"><span class="px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/10 text-primary font-bold">Buổi tối</span><span class="font-label-sm text-label-sm text-secondary font-semibold">Cấp 1/5</span></div><h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Nghe Ca trù &amp; Đờn ca tài tử Nam Bộ</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Thưởng thức làn điệu tri âm mộc mạc bên ánh đèn dầu trên thuyền tam bản trôi lững lờ trên sông, giao lưu ngẫu hứng cùng nghệ nhân đờn kìm.</p><div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm pt-1"><span class="material-symbols-outlined text-[18px] text-outline">local_mall</span><span class="">Cung cấp: Thuyền riêng, trà lài, bánh dân gian miền Tây</span></div></div><div class="pt-space-sm flex items-center justify-between"><div><span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span><span class="font-headline-sm text-headline-sm text-secondary">560.000 đ</span></div><button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm" type="button">Đặt chỗ ngay</button></div></div></article></div>
+</div>
+<!-- ========================================== -->
+<!-- TAB 3: THIÊN NHIÊN THUẦN KHIẾT            -->
+<!-- ========================================== -->
+<div class="tab-content hidden flex-col gap-space-xl" id="thien-nhien">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md bg-surface-container-low p-space-lg rounded-xl">
+<div class="space-y-space-xs max-w-2xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Hơi thở nguyên sơ của rừng nguyên sinh</span>
+<h2 class="font-headline-xl text-headline-xl text-primary">Thiên Nhiên Thuần Khiết &amp; Cân Bằng Sinh Thái</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Bước chân vào những vùng bảo tồn nghiêm ngặt, nơi thảm thực vật hàng trăm năm tuổi và các loài sinh vật hiếm quý sinh tồn tự do.
+          </p>
+</div>
+<div class="flex items-center gap-2 text-on-surface font-label-md text-label-md bg-surface-container-lowest px-space-md py-2 rounded-lg shadow-sm"><span class="material-symbols-outlined text-secondary text-[20px]">nature</span><span class="">6 Tuyến Thám Hiểm Không Tác Động</span></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Item 3.1 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Shinrin yoku forest bathing, mindful traveler gently touching ancient mossy cedar tree in deep misty primordial evergreen rainforest, ethereal sun rays filtering down" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPBqLOzc6g_0-119h2ZC2M2-0798ZPb2qgZ3u4xcVD19yUAPPPnQqNoA0z9EEA4Or0SGChcwbCxLETnQE_Yz93VowWX4abSxbirJPricTetUzjNKSR318baUiiPqPmI33bF_pMhXgHh84kioeo2Sk8gbrFV4_XDwfhaVUUVKnMWnlsGYgmzaMHmVlE-Mh2upN4TXBsGp8m2RPmw02VMVuDpTukkxqQyqF5T0yWY-tQbdDIUNUx0wLc">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Cát Bà</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nửa ngày</span>
+</div>
+<div class="flex flex-col flex-1 p-space-md justify-between gap-space-sm">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Tắm rừng Shinrin-yoku trị liệu</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Đánh thức giác quan bằng liệu pháp hít thở phytoncide trong rừng Kim Giao nguyên chủng cùng chuyên gia hướng dẫn tâm lý học thiên nhiên.</p>
+<div class="mt-space-sm pt-space-xs space-y-1 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">hiking</span>
+<span class="">Thể lực: Dễ chịu (Cấp 1/5)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">check_circle</span>
+<span class="">Gậy leo núi, thảm thiền vỏ trấu</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-secondary">850.000 đ</span>
+<button class="btn-book px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" type="button">Chọn</button>
+</div>
+</div>
+</article>
+<!-- Item 3.2 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Wildlife bird watching with professional telephoto spotting scope at sunrise in dense tropical wetlands forest, rare colorful kingfisher perched on twig" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCntRccwL21UMq92h3XMijTi6N31Wc2s7DhbaSXYYcyhcJprpsKT1G6ewyiKl9jqS7sNM9e6JHPGh6KMLx-yqXXU3VC0GwyU2GkxScM5Olvmdi1uHKpQJEaAp6rs9W4QPF-stZH8FFioXBiExDtWeAycPMOw4SRTJr8PqM8uao8T1i2TLvYC1NDG8jRxGSvMAy0E_2MzBzQaNYnlK6BsPBMiA0lJjuQLd1HqyZSM_-ZDyUYA0lDMYYf">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Nam Cát Tiên</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nguyên ngày</span>
+</div>
+<div class="flex flex-col flex-1 p-space-md justify-between gap-space-sm">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Ngắm chim &amp; Thú ăn đêm bán hoang dã</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Theo dấu chân chuyên gia kiểm lâm đi sâu vào vùng sinh quyển Ramsar, quan sát hồng hoàng, vượn đen má vàng và nai rừng kiếm ăn.</p>
+<div class="mt-space-sm pt-space-xs space-y-1 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">hiking</span>
+<span class="">Thể lực: Vừa phải (Cấp 2/5)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">check_circle</span>
+<span class="">Ống nhòm Nikon 10x42, đèn pin đỏ</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-secondary">1.200.000 đ</span>
+<button class="btn-book px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" type="button">Chọn</button>
+</div>
+</div>
+</article>
+<!-- Item 3.3 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Sunrise cloud inversion from Ky Quan San peak, sea of fluffy white clouds glowing amber and gold, silhouette of adventurer standing atop mountain rock" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCISrJYohhWOhOPLBHwabodMhD3eWt_SNoUgYXhVck59NOxK28_DwkE-eZGskitO6fa4TnBGBdU_XHcaUwqR0XW0iW1BR-tx-mcvc5WDh88X_2NeZYvqTQ-Izqc0XqOy7a4guFTHqepe-Dxuvrp9RG58DCrrBXYaOanIiP6ADnGGZFfPsJStaR-o7zOqC3RBmLI14GYjkKTyw0i3_SY2myfZBXRqz_4MfbkL6wqYvF6PDidOQW7bYC-">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Bạch Mộc Lương Tử</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-secondary text-on-secondary">2N1Đ</span>
+</div>
+<div class="flex flex-col flex-1 p-space-md justify-between gap-space-sm">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Săn đại dương mây Muối &amp; Đỉnh 3046m</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Đón khoảnh khắc bình minh kỳ vĩ khi biển mây bồng bềnh cuộn tràn qua các đỉnh núi sừng sững, nhâm nhi tách cà phê nóng pha phin.</p>
+<div class="mt-space-sm pt-space-xs space-y-1 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">hiking</span>
+<span class="">Thể lực: Thử thách (Cấp 4/5)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">check_circle</span>
+<span class="">Porter bản địa vác đồ, lều trại, xà cạp</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-secondary">2.850.000 đ</span>
+<button class="btn-book px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" type="button">Chọn</button>
+</div>
+</div>
+</article>
+<!-- Item 3.4 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Snorkeling over vibrant protected coral reef in crystal clear turquoise sea in Con Dao, sea turtles swimming peacefully among colorful table corals in sunlit waters" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjYbaENlmL-HOyI-T4Aq0HRwEQSKfpF47vBxS41PmE24vZezjONB1HmQSeVSZ3_9cBcSMzCDEz-5xSLUf_sebCB-Yt_K-QsccZc6BR792tPAHRHZCoFHoGajWzlE9rsyZly8dYhR-yggn-2cWXSn_L0j0VepNtFMD-gLfrIgAR9khYoOKuBjdzXnO8BycLDNu2a6iFqTHVLK4DHRCFOEmdHBYXXpgN0aYdquH_3EooZfPgesbR3oMv">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Côn Đảo</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nguyên ngày</span>
+</div>
+<div class="flex flex-col flex-1 p-space-md justify-between gap-space-sm">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Lặn ngắm san hô &amp; Thả rùa con về biển</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Lặn ống thở khám phá rạn san hô nguyên vẹn tại Hòn Bảy Cạnh và đồng hành cùng trạm kiểm lâm thả các chú rùa con mới nở về đại dương.</p>
+<div class="mt-space-sm pt-space-xs space-y-1 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">hiking</span>
+<span class="">Thể lực: Vừa phải (Cấp 2/5)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">check_circle</span>
+<span class="">Mặt nạ lặn Mares, áo phao tiêu chuẩn</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-secondary">1.650.000 đ</span>
+<button class="btn-book px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" type="button">Chọn</button>
+</div>
+</div>
+</article>
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group"><div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container"><img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Enchanted mossy cloud forest trek in Pu Luong nature reserve with emerald green fern carpet and ancient mist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPBqLOzc6g_0-119h2ZC2M2-0798ZPb2qgZ3u4xcVD19yUAPPPnQqNoA0z9EEA4Or0SGChcwbCxLETnQE_Yz93VowWX4abSxbirJPricTetUzjNKSR318baUiiPqPmI33bF_pMhXgHh84kioeo2Sk8gbrFV4_XDwfhaVUUVKnMWnlsGYgmzaMHmVlE-Mh2upN4TXBsGp8m2RPmw02VMVuDpTukkxqQyqF5T0yWY-tQbdDIUNUx0wLc"><span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Pù Luông</span><span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-secondary text-on-secondary">2N1Đ</span></div><div class="flex flex-col flex-1 p-space-md justify-between gap-space-sm"><div><h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Trekking rừng rêu nguyên sinh Pù Luông</h3><p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Băng qua thung lũng đá vôi ngập tràn dương xỉ cổ đại, chiêm ngưỡng thảm rêu ngọc bích ẩm ướt kỳ bí trên độ cao 1.700m.</p><div class="mt-space-sm pt-space-xs space-y-1 text-on-surface-variant font-body-sm text-body-sm"><div class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-outline">hiking</span><span class="">Thể lực: Thử thách (Cấp 3/5)</span></div><div class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-outline">check_circle</span><span class="">Gậy trekking carbon, túi ngủ chống ẩm, bữa trưa đồi cỏ</span></div></div></div><div class="pt-space-sm flex items-center justify-between"><span class="font-headline-sm text-headline-sm text-secondary">1.750.000 đ</span><button class="btn-book px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm" type="button">Chọn</button></div></div></article><article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group"><div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container"><img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Protected coral reef sanctuary at Hon Mun Nha Trang bay with sea anemone clownfish crystal clear turquoise ocean" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjYbaENlmL-HOyI-T4Aq0HRwEQSKfpF47vBxS41PmE24vZezjONB1HmQSeVSZ3_9cBcSMzCDEz-5xSLUf_sebCB-Yt_K-QsccZc6BR792tPAHRHZCoFHoGajWzlE9rsyZly8dYhR-yggn-2cWXSn_L0j0VepNtFMD-gLfrIgAR9khYoOKuBjdzXnO8BycLDNu2a6iFqTHVLK4DHRCFOEmdHBYXXpgN0aYdquH_3EooZfPgesbR3oMv"><span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Vịnh Nha Trang</span><span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nửa ngày</span></div><div class="flex flex-col flex-1 p-space-md justify-between gap-space-sm"><div><h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Bảo tồn rạn san hô Hòn Mun nguyên sơ</h3><p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Tham gia cùng chuyên gia hải dương học khảo sát phục hồi rạn san hô cành, trải nghiệm lặn ống thở có phao định vị bảo an.</p><div class="mt-space-sm pt-space-xs space-y-1 text-on-surface-variant font-body-sm text-body-sm"><div class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-outline">hiking</span><span class="">Thể lực: Vừa phải (Cấp 2/5)</span></div><div class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-outline">check_circle</span><span class="">Kính lặn chuyên dụng, kem chống nắng rạn san hô an toàn</span></div></div></div><div class="pt-space-sm flex items-center justify-between"><span class="font-headline-sm text-headline-sm text-secondary">1.150.000 đ</span><button class="btn-book px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm" type="button">Chọn</button></div></div></article></div>
+</div>
+<!-- ========================================== -->
+<!-- TAB 4: CUỘC PHIÊU LƯU & MẠO HIỂM           -->
+<!-- ========================================== -->
+<div class="tab-content hidden flex-col gap-space-xl" id="mao-hiem">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md bg-surface-container-low p-space-lg rounded-xl">
+<div class="space-y-space-xs max-w-2xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Thử thách adrenaline trên từng sải bước</span>
+<h2 class="font-headline-xl text-headline-xl text-primary">Cuộc Phiêu Lưu &amp; Thám Hiểm Mạo Hiểm</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Được giám sát bởi chuyên gia thám hiểm quốc tế chuẩn UIAA/IRF, chinh phục địa hình hiểm trở và phá vỡ giới hạn bản thân.
+          </p>
+</div>
+<div class="flex items-center gap-2 text-on-surface font-label-md text-label-md bg-surface-container-lowest px-space-md py-2 rounded-lg shadow-sm"><span class="material-symbols-outlined text-secondary text-[20px]">bolt</span><span class="">6 Cung Đường Kỹ Thuật Cao</span></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<!-- Item 4.1 -->
+<article class="flex flex-col lg:flex-row bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative lg:w-1/2 aspect-[16/10] lg:aspect-auto overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Jungle river trekking through misty canyon, adventurers holding ropes crossing rapids in Phong Nha national park, tropical wilderness rugged terrain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEUrupJwhNS2q3F-vfaGzkaUG2uAPFD5th3sVsYgaPEUu4ZTFClCnPku9t2UF6ijUaltiIDA75m-r0mdDTbfHDcOQtVN3v2t4L4-rDLLUvdvPJYXmPVdhhDHjuUkXrk9P5tm52Ibemj985d5Yj8k9IExG7jt47fj_d0Ws0EY_C23wshPe8A7sQmxh5JK6mhN1yQAZoybVfUo5LxVMlDKgjF6RFPUuP-PIfGZFkpfZLa-Vb23FQtRqj">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-secondary backdrop-blur-sm shadow-sm font-bold">Kỹ thuật</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nguyên ngày</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md lg:w-1/2">
+<div class="space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Băng rừng thẳm &amp; Vượt dòng sông ngầm Tú Làn</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hành trình 14km lội ngược các ghềnh đá cuội, bơi trong hang tối nguyên sinh bằng đèn đội đầu và đu dây vách đá thẳng đứng.</p>
+<div class="space-y-1 text-on-surface-variant font-body-sm text-body-sm">
+<div class="">Thể lực: <strong>Cường độ cao (Cấp 4/5)</strong></div>
+<div class="">Trang bị: <strong>Mũ bảo hộ Petzl, áo phao chuyên dụng, giày lội rừng ráo nước</strong></div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">2.450.000 đ</span>
+</div>
+<button class="btn-book px-space-lg py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+<!-- Item 4.2 -->
+<article class="flex flex-col lg:flex-row bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative lg:w-1/2 aspect-[16/10] lg:aspect-auto overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Rock climber scaling vertical limestone cliff in Cat Ba island with emerald sea bay background, dynamic action sports photography with ropes and harnesses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXrZHopBvEUnbtnuiQ65pzBSJn7poVVJFqJkWtLyFF2k_jz_6Zf6wZhLFq-VMyt1Kn0O85bgqWPMAn3gwK-xLLI7Fx_-48N_2zhnZ0Rr9uMsaxhPOAmR5eTl52_sXv_ZelM_speh65tX0ONW-8oa_VGV2Y5SU3iV_ZAiTMcsSqCL5ZNUMmLkdauBdddgdPpI8Ad10UzRX34Z08kGcjlhbBA8CTmEdazoFsLh0yS4HTFsdwRfS9znaN">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-secondary backdrop-blur-sm shadow-sm font-bold">Kỹ thuật</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nửa ngày</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md lg:w-1/2">
+<div class="space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Leo vách đá tự nhiên Rock Climbing Vịnh Lan Hạ</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Chinh phục những vách đá vôi dựng đứng hướng thẳng ra biển xanh ngọc bích cùng đai bảo hộ và chuyên gia hướng dẫn lộ trình Top-rope.</p>
+<div class="space-y-1 text-on-surface-variant font-body-sm text-body-sm">
+<div class="">Thể lực: <strong>Thử thách (Cấp 3/5)</strong></div>
+<div class="">Trang bị: <strong>Dây động Beal, đai an toàn Black Diamond, giày leo núi La Sportiva</strong></div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">1.400.000 đ</span>
+</div>
+<button class="btn-book px-space-lg py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+<!-- Item 4.3 -->
+<article class="flex flex-col lg:flex-row bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative lg:w-1/2 aspect-[16/10] lg:aspect-auto overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="High canopy zipline through lush tropical jungle canopy in Quang Binh, person soaring through green treetop foliage at high speed, adventure sports" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChYBIzQT_iCiUJoLmUkMEXhGK-2at8_pdXRpTyBp_58faCXLhMMvwATtFFgN5E_5fPc6zmwhQ9a39Xh3VKNl54Dx4ccxU9j9k51bCJLwiHYnJBylV0-BJX0uzvqwTldrANe32BZb0I6Kyr6UsRHp8DlvtOLeqgoOlwz6nfN5O_xKsa-gghSGRISTQKCFb1NkK6iR-wFqdmeB_dXA8VjfSSBRuY0Vz1QUVtE83vUlKY_-ADHMv4nAqr">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm font-bold">Thót tim</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nửa ngày</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md lg:w-1/2">
+<div class="space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Zipline xuyên tán rừng già dài 1.050m</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cảm nhận cơn lốc gió rừng khi bay lượn ở độ cao 80 mét phía trên tán rừng lim cổ thụ và đáp xuống đài quan sát sinh thái lưng chừng núi.</p>
+<div class="space-y-1 text-on-surface-variant font-body-sm text-body-sm">
+<div class="">Thể lực: <strong>Nhẹ nhàng (Cấp 1/5)</strong></div>
+<div class="">Trang bị: <strong>Đai ròng rọc đôi, găng tay hãm tốc, camera hành trình GoPro 4K</strong></div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">780.000 đ</span>
+</div>
+<button class="btn-book px-space-lg py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+<!-- Item 4.4 -->
+<article class="flex flex-col lg:flex-row bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative lg:w-1/2 aspect-[16/10] lg:aspect-auto overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Kayaking down rushing river rapids with white water foam, two athletes paddling fiercely through canyon rock walls, dramatic adventurous sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtwlFlyRWW3aw-Dkb3wAvx7sTG4XBAyBYAnvMYFKRo_3DbWVcdwka-j9sZybsBWRerfBgfy7GTUWbmpdGFSgpBp1Lihg1JiGez8NfX2BBG3Ni-IogLnmNWZoDnP8cXwpvrrt37HPzBJ7kp7o5x9sWyN7C-HdwCMpCN8gUdOgL27KR7y8ywuETNI6V6jxZwmOBMaVVBTzYJqteLhSA7TNftfve1I8Pu_RpU-Qrvd2Hhfo-hEwmQwcty">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-secondary backdrop-blur-sm shadow-sm font-bold">Kỹ thuật</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nguyên ngày</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md lg:w-1/2">
+<div class="space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Chèo Kayak vượt ghềnh ghềnh thác Sông Chày</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tác chiến trên dòng nước xiết cuồn cuộn cấp độ III, điều hướng mũi thuyền lách qua các hốc đá ngầm và chinh phục cảm giác chiến thắng dòng thác dữ.</p>
+<div class="space-y-1 text-on-surface-variant font-body-sm text-body-sm">
+<div class="">Thể lực: <strong>Cường độ cao (Cấp 4/5)</strong></div>
+<div class="">Trang bị: <strong>Thuyền Kayak Dagger chuyên dụng, mái chèo sợi carbon, túi cứu hộ</strong></div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">1.550.000 đ</span>
+</div>
+<button class="btn-book px-space-lg py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+<article class="flex flex-col lg:flex-row bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group"><div class="relative lg:w-1/2 aspect-[16/10] lg:aspect-auto overflow-hidden bg-surface-container"><img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Adventure tourist soaring on long zipline cable directly into Dark Cave entrance over emerald Chay river in Phong Nha" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChYBIzQT_iCiUJoLmUkMEXhGK-2at8_pdXRpTyBp_58faCXLhMMvwATtFFgN5E_5fPc6zmwhQ9a39Xh3VKNl54Dx4ccxU9j9k51bCJLwiHYnJBylV0-BJX0uzvqwTldrANe32BZb0I6Kyr6UsRHp8DlvtOLeqgoOlwz6nfN5O_xKsa-gghSGRISTQKCFb1NkK6iR-wFqdmeB_dXA8VjfSSBRuY0Vz1QUVtE83vUlKY_-ADHMv4nAqr"><span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-secondary backdrop-blur-sm shadow-sm font-bold">Cảm giác mạnh</span><span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nửa ngày</span></div><div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md lg:w-1/2"><div class="space-y-space-sm"><h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Đu dây Zipline khám phá Động Tối</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Tận hưởng đường bay Zipline hai dây dài nhất Việt Nam vào cửa hang ngầm, tắm bùn khoáng tự nhiên sâu trong lòng thạch nhũ triệu năm.</p><div class="space-y-1 text-on-surface-variant font-body-sm text-body-sm"><div class="">Thể lực: <strong>Vừa phải (Cấp 2/5)</strong></div><div class="">Trang bị: <strong>Đai ròng rọc UIAA, đèn soi mũ bảo hiểm, túi chống nước</strong></div></div></div><div class="pt-space-sm flex items-center justify-between"><div><span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span><span class="font-headline-sm text-headline-sm text-secondary">650.000 đ</span></div><button class="btn-book px-space-lg py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm" type="button">Đặt chỗ ngay</button></div></div></article><article class="flex flex-col lg:flex-row bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group"><div class="relative lg:w-1/2 aspect-[16/10] lg:aspect-auto overflow-hidden bg-surface-container"><img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Canyoning and whitewater rafting descending cascade waterfalls in rugged jungle canyon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtwlFlyRWW3aw-Dkb3wAvx7sTG4XBAyBYAnvMYFKRo_3DbWVcdwka-j9sZybsBWRerfBgfy7GTUWbmpdGFSgpBp1Lihg1JiGez8NfX2BBG3Ni-IogLnmNWZoDnP8cXwpvrrt37HPzBJ7kp7o5x9sWyN7C-HdwCMpCN8gUdOgL27KR7y8ywuETNI6V6jxZwmOBMaVVBTzYJqteLhSA7TNftfve1I8Pu_RpU-Qrvd2Hhfo-hEwmQwcty"><span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-secondary backdrop-blur-sm shadow-sm font-bold">Kỹ thuật cao</span><span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nguyên ngày</span></div><div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md lg:w-1/2"><div class="space-y-space-sm"><h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Vượt thác ghềnh &amp; Canyoning Yang Bay</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Thử thách đu dây tụt vách đá dựng đứng giữa làn nước xối xả, nhảy tự do từ mỏm đá cao 8m xuống hố nước trong lành của đại ngàn.</p><div class="space-y-1 text-on-surface-variant font-body-sm text-body-sm"><div class="">Thể lực: <strong>Cường độ cao (Cấp 4/5)</strong></div><div class="">Trang bị: <strong>Đai leo núi chống ngậm nước, giày bám đá Vibram, áo giáp phao</strong></div></div></div><div class="pt-space-sm flex items-center justify-between"><div><span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span><span class="font-headline-sm text-headline-sm text-secondary">1.890.000 đ</span></div><button class="btn-book px-space-lg py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm" type="button">Đặt chỗ ngay</button></div></div></article></div>
+</div>
+<!-- ========================================== -->
+<!-- TAB 5: SỨC KHỎE & WELLNESS                 -->
+<!-- ========================================== -->
+<div class="tab-content hidden flex-col gap-space-xl" id="wellness">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md bg-surface-container-low p-space-lg rounded-xl">
+<div class="space-y-space-xs max-w-2xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Chữa lành thân tâm từ khoáng hoạt tự nhiên</span>
+<h2 class="font-headline-xl text-headline-xl text-primary">Sức Khỏe &amp; Trị Liệu Bản Địa (Wellness)</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Tìm về khoảng lặng tĩnh tại bên dòng suối mát lành, lắng đọng cùng các bài thuốc ngâm tắm lá người Dao Đỏ cổ truyền.
+          </p>
+</div>
+<div class="flex items-center gap-2 text-on-surface font-label-md text-label-md bg-surface-container-lowest px-space-md py-2 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[20px]">spa</span>
+<span class="">3 Liệu Trình Chữa Lành Thân - Tâm</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Item 5.1 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Mindfulness meditation seated on smooth flat stone boulder beside a crystal clear forest creek, morning soft light with mist, peaceful serene tranquility" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSv1NybQcPPCS4bUCiZDCEhJ66l_qj5lyt3Mc95_xlQsuRo38glkbaSA2I4fmL0l_MV8SeyYDJlt-q9QgbetJ_lob_jzFv0mnBMn0elVE4G1u1pqqM8bQVQKNhhPj1Ax_7LVholZrXJj69omLNH7_yXCEBxPTuvNR7NEGR32Oko1FQMsLjnTM34IBd8wYr0yy3ayuvfyFCu1MkbKUXNy8mdGPXsR4KV8Ji3AZB9QJbpem1lSwipq_B">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Đà Lạt</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nửa ngày</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md">
+<div class="space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Thiền định tĩnh tâm bên bờ suối đá</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Lắng nghe thanh âm róc rách của tự nhiên, học kỹ thuật thở sâu Pranayama và giải phóng âu lo dưới bóng râm rừng thông cổ thụ.</p>
+<div class="space-y-1 text-on-surface-variant font-body-sm text-body-sm pt-space-xs">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">fitness_center</span>
+<span class="">Thể lực: Thư giãn tuyệt đối (Cấp 1/5)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">inventory_2</span>
+<span class="">Chuông xoay Tây Tạng, đệm ngồi cói, trà hoa cúc</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between border-t-0 bg-surface-container-low -mx-space-lg -mb-space-lg p-space-md">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">690.000 đ</span>
+</div>
+<button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+<!-- Item 5.2 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Sunrise yoga session atop rolling green tea hill plantations in Moc Chau, gentle golden rays, yogi doing warrior pose in crisp morning mountain air" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEnbn-m8GIs-R02rX8DOnUX3uE8C6ncNXjUhZ9qgUq27ERhbMCDDOvsPGwjHrhZguqqckz_31uuVQk5slTf-axqZVEogelZuh4hffvUYE3Bh0tpc4LiEWdUVjgzhnIuT1G7me1277xPyEfrNU0pe9Ajj1hlkuC2rXYjnGo-R2khXagkzN9EEcNf0JRP5BT2FBnRy5jtFAE0vRorJaHdLLoKXDRhywTDOJFaMCjvnwL1jRvbj3zjkPO">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Mộc Châu</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nửa ngày</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md">
+<div class="space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Yoga đón bình minh trên đồi chè trái tim</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Đón chào những tia nắng đầu ngày tinh khiết nhất, kéo giãn toàn bộ cơ bắp giữa những luống chè Ô Long bát ngát hương cỏ non.</p>
+<div class="space-y-1 text-on-surface-variant font-body-sm text-body-sm pt-space-xs">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">fitness_center</span>
+<span class="">Thể lực: Linh hoạt (Cấp 2/5)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">inventory_2</span>
+<span class="">Thảm yoga Manduka cao cấp, nước detox thảo quả</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between bg-surface-container-low -mx-space-lg -mb-space-lg p-space-md">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">580.000 đ</span>
+</div>
+<button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+<!-- Item 5.3 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Traditional hot mineral spring onsen bath carved in river stone overlooking misty terraced valleys, herbal infusion steam rising, rustic wooden pavilion setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtPzvibfR0bq49CjB9qYvN9Ay0pFIDRFEw9bzMGSowBxQOvaPh1dcr31paCXQldxU30Guj9YlgFg4Di71xYYfVV82aIHLMOegHkQQjGoiXeIpYPTAeYTO_6M9hzyImpa2ru4JFc7z22YsAF8XuXzCDoVhcJAJsEo8VkLIT8C08Ls9_8yhLAyAGoGeySXtJdyH1HUBJDf-fbCn_t9DkQxhzEqZ7SIn6vSxRTn2qrh0QY7Bel_Nq6yKn">
+<span class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full font-label-sm text-label-sm uppercase bg-surface-container-lowest/90 text-primary backdrop-blur-sm shadow-sm">Trạm Tấu</span>
+<span class="absolute bottom-space-sm right-space-sm px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary/90 text-on-primary">Nửa ngày</span>
+</div>
+<div class="flex flex-col flex-1 p-space-lg justify-between gap-space-md">
+<div class="space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Tắm khoáng nóng Onsen thảo mộc bản địa</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ngâm mình trong dòng suối khoáng nóng tự nhiên 43°C giàu lưu huỳnh kết hợp thùng gỗ ngâm bài thuốc 32 vị của phụ nữ Dao Đỏ.</p>
+<div class="space-y-1 text-on-surface-variant font-body-sm text-body-sm pt-space-xs">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">fitness_center</span>
+<span class="">Thể lực: Thư giãn phục hồi (Cấp 1/5)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">inventory_2</span>
+<span class="">Khăn tắm sợi tre organic, trà gừng mật ong rừng</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between bg-surface-container-low -mx-space-lg -mb-space-lg p-space-md">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Chi phí/khách</span>
+<span class="font-headline-sm text-headline-sm text-secondary">890.000 đ</span>
+</div>
+<button class="btn-book px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" type="button">Đặt chỗ ngay</button>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div>
+<!-- ========================================== -->
+<!-- SECTION: LEAVE NO TRACE & SAFETY CODES     -->
+<!-- ========================================== -->
+<section class="w-full bg-surface-container-low py-space-2xl mt-space-xl">
+<div class="w-full max-w-[1440px] mx-auto px-margin space-y-space-2xl">
+<!-- Section Header -->
+<div class="max-w-3xl space-y-space-xs">
+<div class="flex items-center gap-space-xs text-primary font-label-md text-label-md uppercase tracking-widest font-bold">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+<span class="">Quy Chuẩn Thám Hiểm Bền Vững</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-primary">
+          Nguyên Tắc "Leave No Trace" &amp; An Toàn Dã Ngoại Cốt Lõi
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Tại Di Sản Việt, mỗi bước chân lữ khách phải là lời tri ân gửi đến Mẹ Thiên Nhiên. Chúng tôi yêu cầu tất cả thành viên nghiêm cẩn tuân thủ 7 nguyên tắc quốc tế.</p>
+</div>
+<!-- Principles Grid Bento -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Principle 1 -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between gap-space-md">
+<div class="space-y-space-sm">
+<div class="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center font-headline-sm text-headline-sm">01</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Lập Kế Hoạch &amp; Chuẩn Bị Kỹ Lưỡng</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Nắm rõ quy định của ban quản lý rừng, thông tin thời tiết địa phương và rèn luyện thể lực tối thiểu 2 tuần trước chuyến đi.</p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Tránh rủi ro cứu hộ khẩn cấp</span>
+</div>
+<!-- Principle 2 -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between gap-space-md">
+<div class="space-y-space-sm">
+<div class="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center font-headline-sm text-headline-sm">02</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Di Chuyển &amp; Cắm Trại Bền Vững</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Chỉ bước trên lối mòn đã định sẵn. Cắm trại cách nguồn nước tự nhiên tối thiểu 60 mét (200 bước chân) để bảo vệ mạch nước nguồn.</p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Chống sạt lở thảm thực vật bìa rừng</span>
+</div>
+<!-- Principle 3 -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between gap-space-md">
+<div class="space-y-space-sm">
+<div class="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center font-headline-sm text-headline-sm">03</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Quản Lý Rác Thải Tuyệt Đối (Pack-it-out)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mang ra khỏi rừng mọi thứ bạn mang vào. Thu gom cả rác hữu cơ vì chúng làm biến đổi thói quen dinh dưỡng hoang dã của thú rừng.</p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">100% Túi phân hủy sinh học cấp sẵn</span>
+</div>
+<!-- Principle 4 -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between gap-space-md">
+<div class="space-y-space-sm">
+<div class="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center font-headline-sm text-headline-sm">04</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Tôn Trọng Sự Nguyên Bản Của Cổ Vật</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Không bẻ cành lan rừng, không khắc tên lên vách đá hay mang theo đá cuội suối về làm kỷ niệm. Hãy để vẻ đẹp ở lại với đại ngàn.</p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">"Chỉ mang đi những bức ảnh đẹp"</span>
+</div>
+<!-- Principle 5 -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between gap-space-md">
+<div class="space-y-space-sm">
+<div class="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center font-headline-sm text-headline-sm">05</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Giảm Thiểu Tác Động Của Lửa Trại</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Chỉ đốt lửa trong hố đốt chỉ định có lót khay kim loại chống cháy âm ngầm. Dập tắt hoàn toàn bằng nước và khuấy nguội tro tàn trước khi rời đi.</p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Tuyệt đối không nhóm lửa mùa hanh khô</span>
+</div>
+<!-- Principle 6 & 7 Combined Visual Card -->
+<div class="p-space-lg bg-primary-container text-on-primary rounded-xl shadow-sm flex flex-col justify-between gap-space-md">
+<div class="space-y-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest/15 text-primary-fixed flex items-center justify-center font-headline-sm text-headline-sm">06+</div>
+<h3 class="font-headline-sm text-headline-sm text-surface-container-lowest">Tôn Trọng Động Vật Hoang Dã &amp; Cộng Đồng</h3>
+<p class="font-body-sm text-body-sm text-inverse-primary">Quan sát thú rừng từ xa, không cho ăn. Tôn trọng nếp sống và phong tục thiêng của người dân tộc thiểu số khi ghé thăm bản làng.</p>
+</div>
+<div class="flex items-center gap-space-xs text-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[18px]">handshake</span>
+<span class="">Ứng xử văn minh, thấu cảm và trách nhiệm</span>
+</div>
+</div>
+</div>
+<!-- Emergency & Safety Protocol Bar -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm flex flex-col lg:flex-row items-center justify-between gap-space-lg">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-secondary/10 text-secondary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[28px]">medical_services</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary">Đường Dây Hỗ Trợ Khẩn Cấp &amp; Bộ Phận Giám Sát GPS</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tất cả đoàn thám hiểm Di Sản Việt đều được trang bị máy định vị vệ tinh Garmin inReach kết nối trung tâm cứu hộ 24/7.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm w-full lg:w-auto">
+<a class="w-full lg:w-auto text-center px-space-lg py-3 rounded-lg bg-secondary text-on-secondary font-label-md text-label-md hover:brightness-110 transition-all shadow-sm" href="tel:19008899">
+            Hotline Cứu Hộ: 1900 8899
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Modal Drawer for Quick Booking / Itinerary Addition -->
+<aside class="fixed inset-0 z-50 bg-inverse-surface/60 backdrop-blur-sm hidden items-center justify-center p-4" id="bookingModal">
+<div class="bg-surface-container-lowest rounded-xl w-full max-w-lg p-space-lg shadow-2xl flex flex-col gap-space-md animate-in fade-in zoom-in duration-200">
+<div class="flex items-center justify-between pb-space-sm border-b-0">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">bookmark_add</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Thêm Vào Kế Hoạch Viễn Du</h3>
+</div>
+<button class="p-1 rounded-full text-on-surface-variant hover:bg-surface-container" id="closeModalBtn" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="space-y-space-sm">
+<div class="p-space-sm bg-surface-container-low rounded-lg">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Trải nghiệm đang chọn</span>
+<p class="font-headline-sm text-headline-sm text-primary font-bold" id="modalExperienceTitle">Tên trải nghiệm</p>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1">Ngày khởi hành dự kiến</label>
+<input class="w-full px-3 py-2 bg-surface-container-lowest rounded-lg border-0 bg-surface-container font-body-sm text-body-sm text-on-surface outline-none focus:ring-2 focus:ring-primary" type="date">
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1">Số lượng khách</label>
+<input class="w-full px-3 py-2 bg-surface-container-lowest rounded-lg border-0 bg-surface-container font-body-sm text-body-sm text-on-surface outline-none focus:ring-2 focus:ring-primary" max="15" min="1" type="number" value="2">
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1">Ghi chú đặc thù (Chế độ ăn chay/yêu cầu dị ứng)</label>
+<textarea class="w-full px-3 py-2 bg-surface-container-lowest rounded-lg border-0 bg-surface-container font-body-sm text-body-sm text-on-surface outline-none focus:ring-2 focus:ring-primary resize-none" placeholder="Ví dụ: Ăn chay trường, sợ độ cao nhẹ..." rows="2"></textarea>
+</div>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-xs">
+<button class="px-space-md py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container transition-all" id="cancelModalBtn" type="button">Đóng</button>
+<button class="px-space-lg py-2 rounded-lg bg-secondary text-on-secondary font-label-md text-label-md hover:brightness-110 transition-all shadow-sm" id="confirmPlanBtn" type="button">Xác nhận đưa vào Lịch Trình</button>
+</div>
+</div>
+</aside>
+<!-- Client-side Interactive Behavior -->
+<script>
+    (function initExperienceTabs() {
+      const tabTriggers = document.querySelectorAll('.tab-trigger');
+      const tabContents = document.querySelectorAll('.tab-content');
+      const bookingModal = document.getElementById('bookingModal');
+      const modalTitle = document.getElementById('modalExperienceTitle');
+      const closeModalBtn = document.getElementById('closeModalBtn');
+      const cancelModalBtn = document.getElementById('cancelModalBtn');
+      const confirmPlanBtn = document.getElementById('confirmPlanBtn');
+
+      // Tab switcher logic
+      tabTriggers.forEach(trigger => {
+        trigger.addEventListener('click', () => {
+          const targetId = trigger.getAttribute('data-tab-target');
+
+          // Reset triggers
+          tabTriggers.forEach(t => {
+            t.setAttribute('aria-selected', 'false');
+            t.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+            t.classList.add('text-on-surface-variant');
+          });
+
+          // Activate clicked trigger
+          trigger.setAttribute('aria-selected', 'true');
+          trigger.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+          trigger.classList.remove('text-on-surface-variant');
+
+          // Display targeted content with smooth transition
+          tabContents.forEach(content => {
+            if (content.id === targetId) {
+              content.classList.remove('hidden');
+              content.classList.add('flex');
+            } else {
+              content.classList.add('hidden');
+              content.classList.remove('flex');
+            }
+          });
+        });
+      });
+
+      // Quick Booking modal interaction
+      document.querySelectorAll('.btn-book').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const card = e.target.closest('article');
+          const title = card ? card.querySelector('h3').innerText : 'Trải nghiệm thiên nhiên';
+          modalTitle.textContent = title;
+          bookingModal.classList.remove('hidden');
+          bookingModal.classList.add('flex');
+        });
+      });
+
+      const hideModal = () => {
+        bookingModal.classList.add('hidden');
+        bookingModal.classList.remove('flex');
+      };
+
+      if (closeModalBtn) closeModalBtn.addEventListener('click', hideModal);
+      if (cancelModalBtn) cancelModalBtn.addEventListener('click', hideModal);
+
+      if (confirmPlanBtn) {
+        confirmPlanBtn.addEventListener('click', () => {
+          confirmPlanBtn.textContent = 'Đã thêm thành công!';
+          confirmPlanBtn.classList.add('bg-primary-container');
+          setTimeout(() => {
+            confirmPlanBtn.textContent = 'Xác nhận đưa vào Lịch Trình';
+            confirmPlanBtn.classList.remove('bg-primary-container');
+            hideModal();
+          }, 900);
+        });
+      }
+
+      // Close modal on backdrop click
+      bookingModal.addEventListener('click', (e) => {
+        if (e.target === bookingModal) hideModal();
+      });
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low border-t-0"><div class="w-full max-w-[1440px] mx-auto px-margin pt-space-2xl pb-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-xl mb-space-2xl"><div class="lg:col-span-4 space-y-space-md"><div class="flex items-center gap-space-sm"><img alt="Cẩm Nang Du Lịch Di Sản Việt Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGYxQfNEHSlFlDtaHdA-88iLjgddI2SBSTkfNg8eGlxzPUPbfhapU7HSy8C7R7uNgXXNIfUX29vL-pgWhTH7VLYtmOAM6RXg351ffrpdQMapbyo_SZIrPteoJQT0ZNMM_r3jPGXrWgWI8HyOSORZ-PHUftzgpX3XUmNnCDBEaABziHkrAZ36vEH0o9Ncr8I1gQr3MJl_pr5eVKQ23H_hN5fqHNioQqRn5yjQXdU22dtXMEHAUmgXVlNZvv6fJrCthhAw"><span class="font-headline-md text-headline-md text-primary">Cẩm Nang Du Lịch Di Sản Việt</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Nền tảng du lịch thám hiểm và khám phá thiên nhiên hoang sơ. Đồng hành cùng những tâm hồn phiêu lưu tìm về sự nguyên bản của đất trời.</p><div class="p-space-md bg-surface-container rounded-lg space-y-space-xs max-w-sm"><div class="flex items-center gap-space-xs text-primary"><span class="material-symbols-outlined text-[20px]">eco</span><span class="font-label-md text-label-md uppercase tracking-wider">Cam kết Du lịch Bền vững</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">100% chuyến đi theo chuẩn Không Để Lại Dấu Vết (Leave No Trace) và tái tạo 10% doanh thu cho bảo tồn sinh thái địa phương.</p></div></div><div class="lg:col-span-2 space-y-space-md"><h4 class="font-label-lg text-label-lg text-primary uppercase tracking-wider">Địa điểm</h4><ul class="space-y-space-sm font-body-sm text-body-sm text-on-surface-variant"><li class=""><a class="hover:text-primary transition-colors" data-path="dia-diem" href="#">Tây Bắc Hùng Vĩ</a></li><li class=""><a class="hover:text-primary transition-colors" data-path="dia-diem" href="#">Cao Nguyên Vân Nam</a></li><li class=""><a class="hover:text-primary transition-colors" data-path="dia-diem" href="#">Rạn San Hô Côn Đảo</a></li><li class=""><a class="hover:text-primary transition-colors" data-path="dia-diem" href="#">Vườn Quốc Gia Phong Nha</a></li><li class=""><a class="hover:text-primary transition-colors" data-path="dia-diem" href="#">Hang Động Tú Làn</a></li></ul></div><div class="lg:col-span-2 space-y-space-md"><h4 class="font-label-lg text-label-lg text-primary uppercase tracking-wider">Trải nghiệm</h4><ul class="space-y-space-sm font-body-sm text-body-sm text-on-surface-variant"><li class=""><a class="hover:text-primary transition-colors" data-path="trai-nghiem" href="#">Trekking Đường Rừng</a></li><li class=""><a class="hover:text-primary transition-colors" data-path="trai-nghiem" href="#">Chèo Kayak Vịnh Hoang</a></li><li class=""><a class="hover:text-primary transition-colors" data-path="trai-nghiem" href="#">Leo Núi &amp; Cắm Trại Đỉnh</a></li><li class=""><a class="hover:text-primary transition-colors" data-path="trai-nghiem" href="#">Nhiếp Ảnh Thiên Nhiên</a></li><li class=""><a class="hover:text-primary transition-colors" data-path="trai-nghiem" href="#">Hành Trình Sinh Tồn</a></li></ul></div><div class="lg:col-span-4 space-y-space-md"><h4 class="font-label-lg text-label-lg text-primary uppercase tracking-wider">Nhận Cẩm Nang Viễn Du</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Đăng ký bản tin hàng tuần để nhận bản đồ cung đường mới, nhật ký thám hiểm và mã ưu đãi độc quyền.</p><div class="flex flex-col sm:flex-row gap-space-sm"><input class="flex-1 px-space-md py-2.5 bg-surface-container-lowest text-on-surface font-body-sm text-body-sm rounded-lg border-0 outline-none focus:ring-2 focus:ring-primary" placeholder="Địa chỉ email của bạn..." type="email"><button class="px-space-lg py-2.5 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-primary-container transition-all whitespace-nowrap" type="button">Đăng ký</button></div><div class="flex items-center gap-space-md pt-space-xs text-on-surface-variant"><a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-[22px]">public</span></a><a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-[22px]">photo_camera</span></a><a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-[22px]">play_circle</span></a><a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-[22px]">podcasts</span></a></div></div></div><div class="pt-space-lg border-t border-outline-variant/30 flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant font-body-sm text-body-sm"><div class="">© 2025 Cẩm Nang Du Lịch Di Sản Việt. Bản quyền đã được bảo lưu. Giấy phép Lữ hành Quốc tế số 01-928/TCDL.</div><div class="flex items-center gap-space-lg"><span class="">Chính sách Bảo mật</span><span class="">Điều khoản Khai thác</span><span class="">Quy chuẩn Sinh thái</span></div></div></div></footer>
+
+
+
+
+
+</body></html>

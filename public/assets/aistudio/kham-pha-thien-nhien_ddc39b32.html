@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>TerraVenture - Nature &amp; Exploration Travel Platform</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-primary-fixed-variant":"#274e3d","on-primary-container":"#86af99","on-secondary":"#ffffff","on-error":"#ffffff","surface-container-low":"#f7f4e1","surface-container":"#f1eedb","surface-container-lowest":"#ffffff","on-secondary-fixed-variant":"#862201","on-tertiary-fixed-variant":"#6f3800","inverse-surface":"#313124","primary-fixed":"#c1ecd4","error-container":"#ffdad6","secondary-container":"#fe7952","tertiary-fixed":"#ffdcc4","outline-variant":"#c1c8c2","on-error-container":"#93000a","outline":"#717973","surface-bright":"#fdfae7","background":"#fdfae7","on-secondary-fixed":"#3b0900","primary-container":"#1b4332","tertiary":"#3f1d00","secondary-fixed":"#ffdbd1","inverse-on-surface":"#f4f1de","surface-container-highest":"#e6e3d0","inverse-primary":"#a5d0b9","on-surface":"#1c1c11","on-background":"#1c1c11","surface-dim":"#dddbc8","primary-fixed-dim":"#a5d0b9","secondary-fixed-dim":"#ffb5a0","surface-container-high":"#ece9d6","surface":"#fdfae7","surface-variant":"#e6e3d0","on-primary-fixed":"#002114","on-primary":"#ffffff","on-tertiary":"#ffffff","on-surface-variant":"#414844","primary":"#012d1d","secondary":"#a73918","tertiary-container":"#5f2f00","tertiary-fixed-dim":"#ffb780","surface-tint":"#3f6653","on-tertiary-fixed":"#2f1400","on-tertiary-container":"#e39454","error":"#ba1a1a","on-secondary-container":"#6c1900"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-2xl":"4rem","gutter-mobile":"1rem","space-md":"1rem",gutter:"1.5rem","space-xl":"2.5rem","space-xs":"0.25rem","space-sm":"0.5rem","margin-mobile":"1.25rem","space-lg":"1.5rem",margin:"2.5rem"},fontFamily:{"display-lg-mobile":["Outfit"],"body-md":["Inter"],"headline-xl-mobile":["Outfit"],"label-lg":["Outfit"],"headline-md":["Outfit"],"headline-sm":["Outfit"],"display-lg":["Outfit"],"body-lg":["Inter"],"body-sm":["Inter"],"headline-lg":["Outfit"],"label-sm":["Outfit"],"headline-xl":["Outfit"],"label-md":["Outfit"],"headline-lg-mobile":["Outfit"]},fontSize:{"display-lg-mobile":["38px",{lineHeight:"44px",letterSpacing:"-0.01em",fontWeight:"700"}],"body-md":["15px",{lineHeight:"22px",fontWeight:"400"}],"headline-xl-mobile":["30px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"600"}],"label-lg":["14px",{lineHeight:"18px",letterSpacing:"0.02em",fontWeight:"600"}],"headline-md":["22px",{lineHeight:"28px",fontWeight:"600"}],"headline-sm":["18px",{lineHeight:"24px",fontWeight:"600"}],"display-lg":["56px",{lineHeight:"64px",letterSpacing:"-0.02em",fontWeight:"700"}],"body-lg":["18px",{lineHeight:"28px",fontWeight:"400"}],"body-sm":["13px",{lineHeight:"18px",fontWeight:"400"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.01em",fontWeight:"600"}],"label-sm":["10px",{lineHeight:"14px",letterSpacing:"0.06em",fontWeight:"700"}],"headline-xl":["40px",{lineHeight:"48px",letterSpacing:"-0.015em",fontWeight:"600"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.04em",fontWeight:"600"}],"headline-lg-mobile":["24px",{lineHeight:"30px",letterSpacing:"0",fontWeight:"600"}]}}}};</script></head><body class="bg-background text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(27,43,33,0.06)]"><div class="h-20 w-full max-w-[1440px] mx-auto px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-xl"><a class="flex items-center gap-space-sm group" data-path="trang-chu" href="#"><img alt="TerraVenture Logo" class="h-8 w-auto object-contain transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2CDhN_Fg1OzaE7gMrgEdqnwN-GKKnKfV5bVFaR-02l0WWhtUtUBiiTPTMt3KQMjrMOgprn4znrunrOg1pH--crR2GL7rFMnhqoS6SqV5n9GvCQb8ZkKkSQ_BxkKaNzB3ccRMVs745WyR-GU4cOrcpl5O7HFG5lL-uigFSJNsLwdLipb0kqlqB2MlhtpGWLomffo6-3YRULRKRag-RPwKkO1B4vKCM9hkHaOi2yjQRRejQ7ddo0DMc"/><span class="font-headline-md text-headline-md text-primary tracking-tight">TerraVenture</span></a><nav class="hidden xl:flex items-center gap-space-xs p-1" data-active-classes="bg-primary-container text-on-primary font-label-lg text-label-lg rounded-lg"><a class="px-space-md py-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors rounded-lg" data-path="trang-chu" href="#">Trang chủ</a><a class="px-space-md py-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors rounded-lg" data-path="dia-diem" href="#">Địa điểm</a><a class="px-space-md py-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors rounded-lg" data-path="trai-nghiem" href="#">Trải nghiệm</a><a class="px-space-md py-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors rounded-lg" data-path="len-ke-hoach" href="#">Lên kế hoạch</a><a class="px-space-md py-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors rounded-lg" data-path="tin-tuc-su-kien" href="#">Tin tức &amp; Sự kiện</a></nav></div><div class="flex items-center gap-space-md"><button class="hidden md:flex items-center gap-space-sm px-space-md py-2.5 bg-surface-container-low rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" type="button"><span class="material-symbols-outlined text-outline text-[20px]">search</span><span class="font-body-sm text-body-sm text-outline">Tìm điểm đến...</span><kbd class="hidden lg:inline-block px-1.5 py-0.5 font-label-sm text-label-sm bg-surface-container-highest text-on-surface-variant rounded">⌘K</kbd></button><div class="hidden sm:flex items-center gap-1.5 px-space-sm py-2 text-on-surface-variant hover:text-on-surface cursor-pointer rounded-lg hover:bg-surface-container-low transition-colors"><span class="material-symbols-outlined text-[18px]">language</span><span class="font-label-md text-label-md">VN / VND</span></div><a class="inline-flex items-center justify-center px-space-lg py-2.5 bg-secondary text-on-secondary font-label-lg text-label-lg rounded-lg shadow-sm hover:brightness-110 active:scale-[0.99] transition-all" data-path="len-ke-hoach" href="#">Lên lịch trình</a><div class="relative flex items-center pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-fixed" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBsPd6dClF0mFaWr28TseK-0Zs-a2KysZtbKMNHeMSS_Hsz6MZ9bL3JcWR-RL1WpGUPf-DZOa4J_E9EFpA-4p0FaKHzQ6MONyZ-3tYZkMxiaqNT0BpGL1oruhwai5IPzPWH1y-A3QBKLZ4l7gRQhbkBpVu3rducYA_JBzshqOl5VE7WAVyNtNEB7IBJaRG31mYuw9wbMVzDnCTWzYWbEtRiRKxRduW21lP_W59UYs3uYB3FAgkB2l7"/></div></div></div></header><main class="w-full pt-20 bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- HERO SECTION WITH EXPEDITION SEARCH OVERLAY -->
+<section class="relative w-full -mt-20 pt-28 pb-20 md:pb-32 bg-primary overflow-hidden">
+<!-- Atmospheric Visual Layer -->
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center mix-blend-luminosity opacity-40 transform scale-105 transition-transform duration-1000 ease-out" data-alt="Epic cinematic panoramic landscape of mist-draped verdant limestone mountain ranges and raw primordial rainforest in northern Vietnam during golden hour sunrise. Warm sunbeams piercing through low clouds, illuminating winding emerald river canyon below. Ultra high resolution outdoor photography, earthy deep green, golden amber, and soft morning cream tones." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBprj28_jTuTRfyfZjqgghqTXz4IMVt5l1MC27qtATx-YB8LH5xoxI1K7AdJs7FbP8QThgsB6ioUbxTXiA-YIOIGEFp1VpMGNAsGelwASNdyQIy-d4pfYzr-6uztzSRsnpD7VgwJA49A9qMPuUd8MKRuuNSqPNMrVwaLiwxvACnGoW3m3KmkZ-MgFqko1glNeFQvOsr44N0BKf-8iZjQTQvlZyIhaSuxgXbQ1A2PoTROs0HMpzbdMOT')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/60 to-primary/30"></div>
+<div class="absolute inset-0 bg-radial-at-c from-transparent via-primary/40 to-primary"></div>
+</div>
+<div class="relative z-10 max-w-[1440px] mx-auto px-margin flex flex-col items-center">
+<!-- Editorial Overline Badge -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-1.5 bg-primary-container/80 backdrop-blur-md rounded-full mb-space-lg shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+<span class="w-2 h-2 rounded-full bg-secondary -ml-2.5"></span>
+<span class="font-label-md text-label-md text-primary-fixed uppercase tracking-wider">Hành trình thám hiểm mùa khô 2025</span>
+</div>
+<!-- Core Hero Headline -->
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-primary text-center max-w-4xl tracking-tight mb-space-md">
+        Đánh Thức Bản Lĩnh Khám Phá Cùng Thiên Nhiên Hoang Sơ
+      </h1>
+<p class="font-body-lg text-body-md md:text-body-lg text-on-primary-container text-center max-w-2xl mb-space-xl">
+        Chạm vào sự nguyên bản của đất trời. Dẫn đầu những lộ trình băng rừng, vượt thác và cắm trại trên đỉnh non ngàn biệt lập dành cho nhà phiêu lưu đích thực.
+      </p>
+<!-- Expedition Modular Search Matrix -->
+<div class="w-full max-w-5xl bg-surface-container-lowest/95 backdrop-blur-xl p-space-md md:p-space-lg rounded-xl shadow-2xl">
+<form class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-space-md items-end">
+<!-- Destination Field -->
+<div class="lg:col-span-3 flex flex-col gap-1.5 text-left">
+<label class="font-label-md text-label-md text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">explore</span> Điểm đến hoang dã
+            </label>
+<div class="relative">
+<input class="w-full h-12 pl-3 pr-8 bg-surface-container-low rounded-lg text-on-surface font-body-sm text-body-sm placeholder:text-outline/70 focus:outline-none focus:bg-surface-container-lowest" placeholder="Phong Nha, Tà Xùa, Fansipan..." type="text"/>
+<span class="material-symbols-outlined absolute right-2.5 top-3 text-[18px] text-outline pointer-events-none">pin_drop</span>
+</div>
+</div>
+<!-- Departure Date -->
+<div class="lg:col-span-2 flex flex-col gap-1.5 text-left">
+<label class="font-label-md text-label-md text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">calendar_month</span> Khởi hành
+            </label>
+<input class="w-full h-12 px-3 bg-surface-container-low rounded-lg text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest" type="date" value="2025-03-15"/>
+</div>
+<!-- Trip Type Selector -->
+<div class="lg:col-span-3 flex flex-col gap-1.5 text-left">
+<label class="font-label-md text-label-md text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">hiking</span> Thể loại chuyến đi
+            </label>
+<div class="relative">
+<select class="w-full h-12 pl-3 pr-8 bg-surface-container-low rounded-lg text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest appearance-none cursor-pointer">
+<option value="trekking">Trekking Rừng Nguyên Sinh</option>
+<option value="mountaineering">Leo Núi &amp; Chinh Phục Đỉnh</option>
+<option value="camping">Cắm Trại Đêm Ngân Hà</option>
+<option value="eco">Khám Phá Sinh Thái &amp; Hang Động</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-3 text-[18px] text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Participant Counter -->
+<div class="lg:col-span-2 flex flex-col gap-1.5 text-left">
+<label class="font-label-md text-label-md text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">groups</span> Đoàn thám hiểm
+            </label>
+<div class="relative">
+<select class="w-full h-12 pl-3 pr-8 bg-surface-container-low rounded-lg text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest appearance-none cursor-pointer">
+<option value="1">1 Người (Độc hành)</option>
+<option selected="" value="2">2 - 4 Người (Nhóm nhỏ)</option>
+<option value="5">5 - 8 Người (Đội chuyên)</option>
+<option value="10">8+ Người (Tổ chức riêng)</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-3 text-[18px] text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Terracotta Execution Button -->
+<div class="lg:col-span-2">
+<button class="w-full h-12 px-space-md bg-secondary text-on-secondary font-label-lg text-label-lg rounded-lg shadow-md hover:bg-secondary-container transition-all flex items-center justify-center gap-1.5 active:scale-95" type="button">
+<span>Khám Phá Ngay</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</form>
+<!-- Quick Filter Indicators -->
+<div class="flex flex-wrap items-center gap-space-sm pt-space-md mt-space-sm">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Xu hướng tìm:</span>
+<a class="px-2.5 py-1 bg-surface-container-high rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-primary hover:text-on-primary transition-colors" href="#">Tà Xùa mùa mây</a>
+<a class="px-2.5 py-1 bg-surface-container-high rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-primary hover:text-on-primary transition-colors" href="#">Hang Sơn Đoòng &amp; Én</a>
+<a class="px-2.5 py-1 bg-surface-container-high rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-primary hover:text-on-primary transition-colors" href="#">Kỳ Quan Fansipan 3.143m</a>
+<a class="px-2.5 py-1 bg-surface-container-high rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-primary hover:text-on-primary transition-colors" href="#">Đảo Cát Bà bí mật</a>
+</div>
+</div>
+</div>
+</section>
+<!-- IMPACT SPEED STATS BAR (Tonal Sand Offset) -->
+<section class="w-full bg-surface-container-high py-space-xl">
+<div class="max-w-[1440px] mx-auto px-margin">
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Stat 1 -->
+<div class="flex items-center gap-space-md p-space-md bg-surface-container-lowest/80 rounded-xl shadow-sm">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[26px]">terrain</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-primary tracking-tight font-bold">+120</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Địa danh nguyên sơ độc quyền</div>
+</div>
+</div>
+<!-- Stat 2 -->
+<div class="flex items-center gap-space-md p-space-md bg-surface-container-lowest/80 rounded-xl shadow-sm">
+<div class="w-12 h-12 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[26px]">footprint</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-secondary tracking-tight font-bold">45.000+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Nhà thám hiểm đồng hành</div>
+</div>
+</div>
+<!-- Stat 3 -->
+<div class="flex items-center gap-space-md p-space-md bg-surface-container-lowest/80 rounded-xl shadow-sm">
+<div class="w-12 h-12 rounded-lg bg-tertiary-fixed flex items-center justify-center text-tertiary shrink-0">
+<span class="material-symbols-outlined text-[26px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-tertiary tracking-tight font-bold">98%</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Đánh giá chuẩn 5 sao trọn vẹn</div>
+</div>
+</div>
+<!-- Stat 4 -->
+<div class="flex items-center gap-space-md p-space-md bg-surface-container-lowest/80 rounded-xl shadow-sm">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed flex items-center justify-center text-primary-container shrink-0">
+<span class="material-symbols-outlined text-[26px]">nest_eco_leaf</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-primary-container tracking-tight font-bold">100%</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Cam kết sinh thái không rác thải</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SEASONAL TRENDING DESTINATIONS (Grid with Tactical Tags) -->
+<section class="w-full py-space-2xl bg-surface">
+<div class="max-w-[1440px] mx-auto px-margin">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-md">
+<div>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest block mb-space-xs">Khám phá địa lý Việt Nam</span>
+<h2 class="font-headline-xl text-headline-xl text-primary tracking-tight">Điểm Đến Thịnh Hành Mùa Này</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Thời tiết lý tưởng nhất trong năm cho các cung đường hoang dã. Đã được khảo sát trắc địa an toàn và giấy phép lữ hành sinh thái.
+        </p>
+</div>
+<!-- Asymmetrical Bento-Styled Visual Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-lg">
+<!-- Destination 1: Phong Nha (Featured Major Card) -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col group">
+<div class="relative w-full h-80 sm:h-96 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Massive cave entrance of Phong Nha Ke Bang National Park with towering emerald stalactites, turquoise subterranean subterranean river, and sunlight streaming from cave ceiling sinkhole, adventurers trekking in distance. High realism, cinematic depth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6AJEe5AeX2iBvKMsRKs0HRyhL-Y4M038PYwIyjJErhxuTwmSkHQ5NRQPcCWIJRL5b9o12Y5n0QB5ggzblhk_ecMy0YuMnpDmoHDtp4TShBgWbqq_1OStnlJw6cLO7xQQ3RXil7LxA7HmTg9ECRTfOidx5eoJFiyUEHvrQ6z4tgbKw2qstTpmK803m_MwMneJN0WgHcL_6ETVyilg1aMOLaCxlLglf73scY_t_BvJonDdEGCGt8fmh"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent"></div>
+<!-- Badges Floating Upper Left -->
+<div class="absolute top-space-md left-space-md flex flex-wrap gap-2">
+<span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-md rounded-full font-label-sm text-label-sm text-primary font-bold flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">thermostat</span> 22°C - Khô ráo
+              </span>
+<span class="px-space-sm py-1 bg-secondary text-on-secondary rounded-full font-label-sm text-label-sm font-bold flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">fitness_center</span> Cấp độ: Thử thách
+              </span>
+</div>
+<!-- Bottom Floating Quick Title Inside Image -->
+<div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary-fixed">Quảng Bình · Di sản UNESCO</span>
+<h3 class="font-headline-lg text-headline-lg text-on-primary tracking-tight">Vườn Quốc Gia Phong Nha - Kẻ Bàng</h3>
+</div>
+</div>
+<div class="p-space-lg flex flex-col justify-between flex-1 bg-surface-container-lowest">
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mb-space-md">
+              Chinh phục hệ thống hang động cổ đại 400 triệu năm, vượt thung lũng Sinh Tồn, bơi qua sông ngầm nguyên sơ dưới mái vòm đá vôi hùng vĩ.
+            </p>
+<div class="flex items-center justify-between pt-space-sm">
+<div class="flex items-center gap-space-md text-outline font-body-sm text-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">schedule</span> 3 Ngày 2 Đêm</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">route</span> 28 km Trek</span>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-outline block">Trọn gói từ</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">5.890.000₫</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Destination 2: Fansipan & Hoàng Liên Sơn -->
+<div class="lg:col-span-5 bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col group">
+<div class="relative w-full h-64 sm:h-72 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Rugged mountain ridge of Mount Fansipan and Hoang Lien Son range shrouded in swirling white clouds at sunrise, rugged rocky trail and alpine bamboo forest, solitary hiker looking into abyss. Dramatic golden sunlight, documentary style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCN8_WQzJg2lp-e6SnAkoCTgbJKl2Sx8Lex7l3zMoptxiVObdIKRGW4ri62fYBqZunY_HBGVRLqHbuFnOlJRteB-hquPU-y8FbUxviw0DpiiwG0bYxG1I11RYIWuqCy1c7tx8Uo2nrfqU32D7PzimRQOz1OdaVTlijmPog5O9xstBC3Lcffn2sWau35nEDPz8YXqRnp-pPhnUlZiJwQPoVlNvgx4MxQqoo7MVZ6_AVvo_P7dbZz9YBP"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent"></div>
+<div class="absolute top-space-md left-space-md flex gap-2">
+<span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-md rounded-full font-label-sm text-label-sm text-primary font-bold flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">thermostat</span> 8°C - Lạnh sâu
+              </span>
+<span class="px-space-sm py-1 bg-tertiary-container text-on-tertiary-container rounded-full font-label-sm text-label-sm font-bold flex items-center gap-1 shadow-sm">
+                Độ khó: 4/5
+              </span>
+</div>
+<div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary-fixed">Lào Cai · Nóc nhà Đông Dương</span>
+<h3 class="font-headline-md text-headline-md text-on-primary">Dãy Hoàng Liên Sơn &amp; Fansipan</h3>
+</div>
+</div>
+<div class="p-space-lg flex flex-col justify-between flex-1 bg-surface-container-lowest">
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mb-space-md">
+              Cung đường leo bộ truyền thống qua rừng thảo quả và trảng tre gai để chạm tay vào cột mốc 3.143m kiêu hãnh.
+            </p>
+<div class="flex items-center justify-between pt-space-sm">
+<span class="text-outline font-body-sm text-body-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">altitude</span> Độ cao 3.143m
+              </span>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">3.450.000₫</span>
+</div>
+</div>
+</div>
+<!-- Destination 3: Đảo Phú Quý Hoang Sơ -->
+<div class="lg:col-span-4 bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col group">
+<div class="relative w-full h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Remote volcanic coast of Phu Quy island Vietnam with dramatic black basalt cliffs, crystal-clear turquoise ocean waves crashing into natural rock pools, empty sea horizons under glowing midday sunshine. Crisp fine art coastal landscape." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtABSV79senFI3hBlQjl9f-wWLDwiKN8HIHjQr9broHXR6fDnEGzuu9TzwvRfXoDjQLpF6hYLtv6zFBBoU6L1m5i3rQxhvekWH3IBN11ZFzggBXiaLsmgy0C5wS8WCUUVrI30zcVFAL_q1aoBesh7kZsfe7CWUfwir2AXfXJQuZW9VHrD1oUo76OA6KbN-YM6hAwUk8__z5eTT2o9o8pi-RAXkt2en7wOqgC5ePFTXJvIk09E2F0RA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent"></div>
+<div class="absolute top-space-sm left-space-sm">
+<span class="px-space-sm py-0.5 bg-surface-container-lowest/90 backdrop-blur-md rounded-full font-label-sm text-label-sm text-primary font-bold">28°C · Nắng biển</span>
+</div>
+<div class="absolute bottom-space-sm left-space-md text-on-primary">
+<h4 class="font-headline-sm text-headline-sm text-on-primary">Đảo Phú Quý Hoang Sơ</h4>
+<span class="font-label-sm text-label-sm text-primary-fixed">Bình Thuận</span>
+</div>
+</div>
+<div class="p-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">kayaking</span> Lặn ngắm rạn san hô
+            </span>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">2.990.000₫</span>
+</div>
+</div>
+<!-- Destination 4: Cao Nguyên Tà Xùa -->
+<div class="lg:col-span-4 bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col group">
+<div class="relative w-full h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Breathtaking ocean of dense white clouds sweeping around the razor-sharp mountain ridge of Ta Xua dinosaur spine in Son La Vietnam at daybreak. Golden ethereal sunlight washing over mountain summit silhouette. High dynamic range travel photo." src="https://lh3.googleusercontent.com/aida-public/AB6AXuARGnTGZyDOYycTNIN27oQvGwNYTt4LEfifzP8259DkRSCV6RCeVfb3LZcEPO7XiiPLTobnmurMeeGiNhAJpEYwx04P-S-z6nr5m1CC56tBWsq6J6UlYV0_4zdec7dTph7V01UtTgFmIiYV_eVlMFJt54Ao5e2i6WR5pCXCpJAEKMCbKO1j3M241rzaIWLr88eY74EdFu1kRJHxsq4Nr8slgcSMgqwivkClJi5uabP67OFNm36B12sk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent"></div>
+<div class="absolute top-space-sm left-space-sm">
+<span class="px-space-sm py-0.5 bg-surface-container-lowest/90 backdrop-blur-md rounded-full font-label-sm text-label-sm text-primary font-bold">14°C · Biển mây</span>
+</div>
+<div class="absolute bottom-space-sm left-space-md text-on-primary">
+<h4 class="font-headline-sm text-headline-sm text-on-primary">Cao Nguyên Tà Xùa Săn Mây</h4>
+<span class="font-label-sm text-label-sm text-primary-fixed">Sơn La</span>
+</div>
+</div>
+<div class="p-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">cloud</span> Sống lưng khủng long
+            </span>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">2.450.000₫</span>
+</div>
+</div>
+<!-- Destination 5: Thác Bản Giốc -->
+<div class="lg:col-span-4 bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col group">
+<div class="relative w-full h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Spectacular tiered multi-level Ban Gioc waterfall roaring over verdant karst cliffs into jade-green water, morning mist rising with vibrant green rice paddies and karst mountain peaks in background. Cao Bang Vietnam nature exploration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCACCtbDLqqQ8UyookwPeDnVbjY5ujK9vxchjrVgkDeVcXy1OiJdt3yEj39mUCJTouXJmh80i0odRW6AGBLO0LfTGfTZXdd7ILd0UhUbKS5jtrMGUgLz2uk2Myq-hRuMzeKvD8AODS5mHd6sJW-uH669JV3kXshib6ya62_zQT-7ezeORFhlbJxwbtK3epo2r309lXfiQ9qeu0t2akMmyI06NNmfct2XKjY8NGklySDmAeX7cc5D1JP"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent"></div>
+<div class="absolute top-space-sm left-space-sm">
+<span class="px-space-sm py-0.5 bg-surface-container-lowest/90 backdrop-blur-md rounded-full font-label-sm text-label-sm text-primary font-bold">20°C · Mát lành</span>
+</div>
+<div class="absolute bottom-space-sm left-space-md text-on-primary">
+<h4 class="font-headline-sm text-headline-sm text-on-primary">Kỳ Quan Thác Bản Giốc</h4>
+<span class="font-label-sm text-label-sm text-primary-fixed">Cao Bằng</span>
+</div>
+</div>
+<div class="p-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">water_drop</span> Vực thác đa tầng
+            </span>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">3.120.000₫</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SIGNATURE EXPERIENCES COLLECTION (Editorial Mosaic) -->
+<section class="w-full py-space-2xl bg-surface-container">
+<div class="max-w-[1440px] mx-auto px-margin">
+<div class="text-center max-w-3xl mx-auto mb-space-2xl">
+<span class="font-label-md text-label-md text-primary uppercase tracking-widest block mb-space-xs">Bộ Sưu Tập Trải Nghiệm Tiêu Biểu</span>
+<h2 class="font-headline-xl text-headline-xl text-primary tracking-tight mb-space-sm">Không Đơn Thuần Là Du Lịch, Đây Là Thử Thách</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Các hành trình được thiết kế theo tiêu chuẩn an toàn quốc tế, dẫn dắt bởi chuyên gia sinh tồn và nhà khoa học địa chất.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Experience 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all p-space-md flex flex-col group">
+<div class="w-full h-56 rounded-lg overflow-hidden mb-space-md relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Intense point of view shot of an explorer trekking through dense primary ancient tropical jungle with giant moss-covered trees, thick vines, and filtered green light. Earthy natural forest atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsjx5LNpQzSH6OhJi75Gt38goakuIXYE78-SAYpMWyWUx6NykNGpFUbImFDwcHXUyBUqeKsCAm3pwZ1cWUTmKlvuigBpDVZwOEHJa9cIoPQjNHNPD2Iie6f2fAfevOsX5VgOTJFwip0a3dO0GkTJ6EDr6Y6wKLWbH2Y_TFxsXlfR5V2cHjJCxwn78UOqDpCOHFWxgAy3BVlxIZ2J9WbKSwXzsKlJwdx4btvCNag8oKKLeQDkmcAdc7"/>
+<div class="absolute top-2 right-2 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">hiking</span>
+</div>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Thực Địa Rừng Sâu</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1 mb-2">Trekking Băng Rừng Nguyên Sinh</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Lội qua các khe suối ngầm, học kỹ năng định vị la bàn và nhận biết thảm thực vật dược liệu cổ truyền.
+              </p>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Thời lượng: 2 - 4 ngày</span>
+<a class="text-primary hover:text-secondary flex items-center font-label-md text-label-md font-semibold" href="#">
+                Chi tiết <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Experience 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all p-space-md flex flex-col group">
+<div class="w-full h-56 rounded-lg overflow-hidden mb-space-md relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Solo adventurer paddle boarding with SUP on a serene mirror-calm mountain alpine lake surrounded by misty pine forests in Da Lat early morning. Soft pastel dawn colors, quiet stillness, photorealistic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7JqvmewB9ANy1omaiM05DZYq8nV_EFdODd5R35IteOJa7bQXkfVCjWjcJUeEkjizD9uqeZctfQDuoSTd9iN62RJzjynnImB5LoMr9XQxN2s8GBQlRFQoxkO4ueNBseBJNCi9_xufjOs46faL0QBV00kDUfodE5jQGbkaNj9KdBkssPQ8EghlHoK5TLo4sz9w7z6GWZhIn-WTGph-7KGQzTR30eLaI2WqdM343mo2-SIBAcRmDHh9A"/>
+<div class="absolute top-2 right-2 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">kayaking</span>
+</div>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Hồ Thượng Ngàn</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1 mb-2">Chèo SUP Trên Hồ Trên Núi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Lướt nhẹ giữa làn sương mai lững lờ trên mặt hồ Tuyền Lâm hoặc Ba Bể, tận hưởng không gian tĩnh lặng tuyệt đối.
+              </p>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Thời lượng: 1 - 2 ngày</span>
+<a class="text-primary hover:text-secondary flex items-center font-label-md text-label-md font-semibold" href="#">
+                Chi tiết <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Experience 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all p-space-md flex flex-col group">
+<div class="w-full h-56 rounded-lg overflow-hidden mb-space-md relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Illuminated orange tent perched on a high grassy mountain plateau at midnight under an astonishingly vivid Milky Way galaxy with millions of sparkling stars, subtle campfire glowing nearby. Astrophotography masterpiece." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOzXcjqwVlr_GKMOTgIwhr7JHRvH3S7QwAHBJhbwzrlC_I_N5W6n28legcdGp162-sho6v5ydYnclb5hVvORpavCl16ouHbfylMGolhrAiKsECnHk7u_Zz7BMEjea5NW_FUaYhXEsaU5bk2anZDynx2ofvT7vCUSoVG93-myTNujpxtiZ8stLjaGRecRnw8GyDEC4107Lsrfz5ZLMe5fK3mu2-bd2ObWc-bZ6bUSRVJxLHDIjvU0xb"/>
+<div class="absolute top-2 right-2 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">camping</span>
+</div>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Thiên Văn Dã Ngoại</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1 mb-2">Cắm Trại Ngắm Dải Ngân Hà</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Dựng lều trên những cao nguyên không ô nhiễm ánh sáng, ngắm nhìn vòm trời sao lấp lánh bên bếp lửa bập bùng.
+              </p>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Thời lượng: Đêm cuối tuần</span>
+<a class="text-primary hover:text-secondary flex items-center font-label-md text-label-md font-semibold" href="#">
+                Chi tiết <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Experience 4 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all p-space-md flex flex-col group">
+<div class="w-full h-56 rounded-lg overflow-hidden mb-space-md relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Speleologist caver with headlamp rappelling down a colossal vertical limestone cave shaft into an underground subterranean canyon with turquoise emerald subterranean river. Dynamic action, dramatic shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDByCdBmziyHinycBdqIHbWkLl1K9RmnV1JRPpx_oGCsdw8gVM4qsAEPvewiO8buGstxhGG9XwDFPcMdghZJLQL2dBt0yrJP3_0At9U07drq4lGhHYPXEr-xKGcBFm8oOyFFQaTNeLxpcINBw1VxUfa_Ey-3WCzIaAxHz-dYjEMeKzBmCDkWccZJVRCMi8D3gMHSFsYlxMaqU1WhYjeaiiO4lmuFrM9QbYSWC0XnDSvtsu8LoCZZfY3"/>
+<div class="absolute top-2 right-2 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">explore</span>
+</div>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Thám Hiểm Lòng Đất</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1 mb-2">Tour Thám Hiểm Hang Động Sâu</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Đu dây Abseiling vách dựng đứng 80m, luồn qua thạch nhũ triệu năm và bơi qua các dòng sông ngầm kỳ bí.
+              </p>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Thời lượng: 3 - 5 ngày</span>
+<a class="text-primary hover:text-secondary flex items-center font-label-md text-label-md font-semibold" href="#">
+                Chi tiết <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- EXCLUSIVE BENEFITS (Why TerraVenture Leads) -->
+<section class="w-full py-space-2xl bg-surface">
+<div class="max-w-[1440px] mx-auto px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-5 space-y-space-md">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest block">Chuẩn mực phiêu lưu</span>
+<h2 class="font-headline-xl text-headline-xl text-primary tracking-tight">An Tâm Tiến Bước Cùng Bộ Đặc Quyền Riêng</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Khác biệt của TerraVenture nằm ở sự chuẩn bị khắt khe nhất về an toàn và bảo tồn. Bạn tự do bứt phá giới hạn cá nhân, phần còn lại đã có đội ngũ chuyên gia đảm nhiệm.
+          </p>
+<div class="space-y-space-md pt-space-sm">
+<div class="flex gap-space-md p-space-md bg-surface-container-low rounded-xl">
+<div class="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">map</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-1">Bản Đồ Offline Chi Tiết Độc Lập</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Tích hợp toạ độ GPS vệ tinh, trạm nước sạch, điểm cắm trại khẩn cấp và đường mòn không cần sóng viễn thông.
+                </p>
+</div>
+</div>
+<div class="flex gap-space-md p-space-md bg-surface-container-low rounded-xl">
+<div class="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">person_pin_circle</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-1">Hướng Dẫn Viên Bản Địa Bản Xứ</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Người con của núi rừng hiểu từng gốc cây, dòng chảy, sở hữu chứng chỉ cứu hộ quốc tế WFR và văn hoá bản địa sâu sắc.
+                </p>
+</div>
+</div>
+<div class="flex gap-space-md p-space-md bg-surface-container-low rounded-xl">
+<div class="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">health_and_safety</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-1">Bảo Hiểm Thám Hiểm Toàn Diện 2 Tỷ VNĐ</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Gói bảo hiểm mạo hiểm bao gồm chi phí trực thăng ứng cứu địa hình hiểm trở và hỗ trợ y tế chuyên dụng 24/7.
+                </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Tactical UI Visual Preview -->
+<div class="lg:col-span-7 relative">
+<div class="relative w-full h-[480px] rounded-2xl overflow-hidden shadow-xl bg-primary-container">
+<img class="w-full h-full object-cover mix-blend-overlay opacity-80" data-alt="An expedition leader holding a specialized compass and topographic GPS handheld terminal on an exposed rocky ridge facing sweeping misty Vietnamese valleys. Outdoor gear, professional expedition aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFnYmphZZkTq_LIQTqJw3s10-xWS8iRLcdOk0aae5ruJzfBwPCiNQ_p68q1UYGc0MylVSIyYOLwkon8B_gDOWzERXlqW1kpnDUPrRUrgpu1ipGWSCQTSa7VXhgtN6InZWcVU5HluCdoeVsCG79ajj4bp3O3Aw7TOJw9-aBSyqUMqCGfIEFcU-zjwy75SkWY4Yk8b5DPkxoDqHvgCNsH2k77pnugWxu3jbrJVyZyZTcUUYv6WmeefPo"/>
+<!-- Floating Tactical UI Overlay Card -->
+<div class="absolute bottom-6 left-6 right-6 p-space-md bg-surface-container-lowest/95 backdrop-blur-md rounded-xl shadow-lg flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[26px]">satellite_alt</span>
+</div>
+<div>
+<div class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Kênh cứu hộ vệ tinh TerraGuard</div>
+<div class="font-label-lg text-label-lg text-primary">Tần số Garmin InReach: 144.800 MHz</div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-block w-2.5 h-2.5 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-primary-container font-bold">Trực ban 24/7 Hoạt động</span>
+</div>
+</div>
+<!-- Elevation Graphic Chip -->
+<div class="absolute top-6 right-6 px-space-md py-space-sm bg-primary/90 text-on-primary backdrop-blur-md rounded-lg shadow-md font-mono text-body-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary-fixed">signal_cellular_alt</span>
+<span>GPS: 22.3039° N, 103.7750° E</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TRAVELER TESTIMONIALS (Raw Experiences & Field Reviews) -->
+<section class="w-full py-space-2xl bg-surface-container-low">
+<div class="max-w-[1440px] mx-auto px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-md">
+<div>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest block mb-space-xs">Cảm xúc người đi trước</span>
+<h2 class="font-headline-xl text-headline-xl text-primary tracking-tight">Tiếng Lòng Từ Những Kẻ Lữ Hành</h2>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">4.96 / 5.0</span>
+<span class="font-body-sm text-body-sm text-outline">(Hơn 3.200 nhật ký thực tế)</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Review 1 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-secondary mb-space-md">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic mb-space-lg">
+              "Chuyến đi Sơn Đoòng cùng TerraVenture là trải nghiệm thay đổi góc nhìn cuộc sống của tôi. Đội ngũ porter người bản địa ấm áp, đồ ăn nóng sốt giữa rừng sâu và tinh thần bảo vệ thiên nhiên không để lại một cọng rác nào làm tôi vô cùng xúc động."
+            </p>
+</div>
+<div class="flex items-center gap-space-md pt-space-md">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait photo of a young Vietnamese female trekker smiling warmly with hiking gear and backpack against a backdrop of green mountains." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjiuiIGj3NR9TEcMSYsme9o-fR-F331nrAbh5HLXO4BKEwpk16-vUzX3pLGWHa5WIN-iRF7IHy6Gsyq-wXCvV7PJ15ZSQmci2iVSQNhPgQJ2pfQ8LdS4fN-57YOskLMzKEe47wngStlSzr_0KHVJXUTQ5bOpYYzN6zaUlXxTAyUCXUdgAoP_G66pGVWFCzeTTwsO_eDHoJ2-i0wktAIHeUQV11gXW-2JV_rW-goNmUwUbZojTJ9VdF"/>
+<div>
+<h5 class="font-label-lg text-label-lg text-primary">Lê Mai Anh</h5>
+<span class="font-body-sm text-body-sm text-outline">Nhiếp ảnh gia tự do · Hà Nội</span>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-secondary mb-space-md">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic mb-space-lg">
+              "Tôi ấn tượng nhất là tính kỷ luật và sự chuẩn bị y tế bài bản. Khi một thành viên trong đoàn có dấu hiệu hạ thân nhiệt ở đỉnh Tà Xùa, hướng dẫn viên đã xử lý chỉ trong 5 phút. Đi thám hiểm phải chọn đơn vị chuyên nghiệp như thế này."
+            </p>
+</div>
+<div class="flex items-center gap-space-md pt-space-md">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of an experienced male trail runner in his thirties wearing a technical windbreaker outdoors in nature." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgSgmc2-ylK5cPJUyDg5lSJE4Wp6gr5B8lAIGjjGRfveQa7U6jyvYltfyewkKhs4wz8oggaQTY24CqMag1tKXdwmx8jfZxTVvAZoMx2fL3SjdhLBGXFm5h9SqGX2Rgh-McG1xKZta6PgKN64am7R4LyOWaJQ7801IGgOxT2zK8oRtZ_4GouQvPUq4RVwKlkCNS0mH4oxBuTdwC93Y19d9-plwPucibP0p_9uJuCqDXhI-8hmiXqpuW"/>
+<div>
+<h5 class="font-label-lg text-label-lg text-primary">Trần Hoàng Long</h5>
+<span class="font-body-sm text-body-sm text-outline">Trail Runner &amp; Kỹ sư · TP.HCM</span>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-secondary mb-space-md">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic mb-space-lg">
+              "Đảo Phú Quý và Côn Đảo qua lăng kính TerraVenture hoàn toàn khác du lịch đại trà. Chúng tôi chèo kayak ra các bãi đá chưa có tên, lặn tự do ngắm rùa biển đẻ trứng. Cảm giác được hòa vào nhịp thở của tự nhiên thật kỳ diệu!"
+            </p>
+</div>
+<div class="flex items-center gap-space-md pt-space-md">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait photo of a smiling Vietnamese woman adventurer wearing sunglasses and outdoor bandana next to turquoise ocean." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWj1dC5ruOMlEN7lJgwYCzI190s7FCx8Yt3OGqkGXOwdkusEEC4tPDmlQFSSdfdDQd-TR6v02B_BccWhAOskPQxLGEz-4NCniWuy8XXdZO9fdL4VlsVovZxmk9ZO_VEfrBgJjCvBNKroj9Caug67_xhFw9zYJ5WjHayjuYHq7fCvdWZ9SBQybymPPtkFKGhRTcN7HP2-QMxkaNGFyMyaO_L2OApCEqjXusr8MO5fbRPnL5Jd4AN_gE"/>
+<div>
+<h5 class="font-label-lg text-label-lg text-primary">Nguyễn Thu Thảo</h5>
+<span class="font-body-sm text-body-sm text-outline">Travel Blogger · Đà Nẵng</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SPRING EXPEDITION FIELD GUIDE CALL-TO-ACTION BANNER -->
+<section class="w-full py-space-2xl bg-surface">
+<div class="max-w-[1440px] mx-auto px-margin">
+<div class="relative rounded-2xl bg-primary-container overflow-hidden p-space-lg md:p-space-2xl shadow-xl">
+<!-- Texture & Light Background -->
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center mix-blend-overlay opacity-20" data-alt="Detailed close-up texture of weathered topographic contour map lines printed on vintage waterproof parchment paper with compass and carabiner." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBB3bi0EBs-sVAzp6u9LEUulIC3saVsWyj4eu-LsQHE29BNqL56qK7qRalqlHqOu7Auzqcjq-nGRB7S8JmHCtsC0wwgbT4ZSn6wROwYf4LeIIZQfVaMhZR5Zp8SGPgRPmL-i7JtTWjhb1W4KjdHwhwE5UK_TQag-kJ91hiCMMpJDrUUyOvj97l6yL1YyNOaBndm6WAAmdtiCOWxwqxaCXmGa4hTIQyXBXD4_UlISt2NRea8CLOiYLeU')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-r from-primary-container via-primary-container/90 to-primary-container/40"></div>
+</div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-8 space-y-space-md">
+<div class="inline-flex items-center gap-space-xs px-3 py-1 bg-secondary text-on-secondary rounded-full font-label-sm text-label-sm uppercase tracking-wider">
+              Phiên bản giới hạn Mùa Xuân 2025
+            </div>
+<h2 class="font-display-lg text-headline-xl-mobile md:text-headline-xl text-on-primary tracking-tight">
+              Nhận Miễn Phí Bộ Cẩm Nang Trekking Mùa Xuân: Bí Kíp &amp; Toạ Độ Ẩn
+            </h2>
+<p class="font-body-lg text-body-md md:text-body-lg text-on-primary-container max-w-2xl">
+              Tài liệu độc quyền 86 trang chuẩn bị kỹ năng sinh tồn, danh sách trang bị tối giản (Ultralight Gear), và 12 cung đường ngắm hoa đỗ quyên đỉnh Fansipan ít người biết đến.
+            </p>
+<!-- Instant Lead Capture Form -->
+<form class="flex flex-col sm:flex-row gap-space-sm max-w-xl pt-space-xs">
+<input class="flex-1 h-13 px-space-md bg-surface-container-lowest text-on-surface font-body-sm text-body-sm rounded-lg focus:outline-none" placeholder="Nhập email để tải tài liệu PDF (34MB)..." type="email"/>
+<button class="h-13 px-space-lg bg-secondary text-on-secondary font-label-lg text-label-lg rounded-lg shadow-md hover:bg-secondary-container transition-all whitespace-nowrap active:scale-95" type="button">
+                Nhận Cẩm Nang Ngay
+              </button>
+</form>
+<p class="font-label-sm text-label-sm text-on-primary-container/70 flex items-center gap-1.5 pt-space-xs">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+              Bảo mật tuyệt đối. Tải về tức thì kèm file toạ độ GPX tương thích điện thoại &amp; đồng hồ GPS.
+            </p>
+</div>
+<!-- Illustrated Guidebook Preview Accent -->
+<div class="lg:col-span-4 flex justify-center">
+<div class="relative w-64 h-80 rounded-xl bg-surface-container-lowest shadow-2xl p-space-md flex flex-col justify-between transform rotate-2 hover:rotate-0 transition-transform duration-500">
+<div class="space-y-space-xs">
+<div class="h-2 w-12 bg-secondary rounded-full"></div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold">CẨM NANG THỰC ĐỊA 2025</div>
+<div class="font-label-sm text-label-sm text-outline">TerraVenture Expedition Lab</div>
+</div>
+<div class="w-full h-32 rounded-lg bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Artistic graphic cover illustration of deep mountain peaks under stars in emerald green and terracotta tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNbSr7EfRx1Ffh0A9mgZzDAenoMXHZSttapUPSfKzh1nsk8XTkL1N9XIP5wTXWxdF2NM0sliTSLNSMxg05Fi7vEkBy17HLp6ZLqxrNKv3zehtbzucmUif9QpGirDx2Qt9lQX_ZVQXLuL_PkblM4oAphOAr7yyFHB5nnMSEZ0RXHV99LNFFfYuZX5LwrJqlLlzOVXvFh6YMvlcpSCZXHvOqsNOu4DySeebiATYQd1XiOE3jZpFP6G_T"/>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>PDF · GPX · KML</span>
+<span class="font-bold text-secondary">TẢI VỀ 100% MIỄN PHÍ</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-low border-t-0"><div class="w-full max-w-[1440px] mx-auto px-margin pt-space-2xl pb-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-xl mb-space-2xl"><div class="lg:col-span-4 space-y-space-md"><div class="flex items-center gap-space-sm"><img alt="TerraVenture Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2CDhN_Fg1OzaE7gMrgEdqnwN-GKKnKfV5bVFaR-02l0WWhtUtUBiiTPTMt3KQMjrMOgprn4znrunrOg1pH--crR2GL7rFMnhqoS6SqV5n9GvCQb8ZkKkSQ_BxkKaNzB3ccRMVs745WyR-GU4cOrcpl5O7HFG5lL-uigFSJNsLwdLipb0kqlqB2MlhtpGWLomffo6-3YRULRKRag-RPwKkO1B4vKCM9hkHaOi2yjQRRejQ7ddo0DMc"/><span class="font-headline-md text-headline-md text-primary">TerraVenture</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Nền tảng du lịch thám hiểm và khám phá thiên nhiên hoang sơ. Đồng hành cùng những tâm hồn phiêu lưu tìm về sự nguyên bản của đất trời.</p><div class="p-space-md bg-surface-container rounded-lg space-y-space-xs max-w-sm"><div class="flex items-center gap-space-xs text-primary"><span class="material-symbols-outlined text-[20px]">eco</span><span class="font-label-md text-label-md uppercase tracking-wider">Cam kết Du lịch Bền vững</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">100% chuyến đi theo chuẩn Không Để Lại Dấu Vết (Leave No Trace) và tái tạo 10% doanh thu cho bảo tồn sinh thái địa phương.</p></div></div><div class="lg:col-span-2 space-y-space-md"><h4 class="font-label-lg text-label-lg text-primary uppercase tracking-wider">Địa điểm</h4><ul class="space-y-space-sm font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="dia-diem" href="#">Tây Bắc Hùng Vĩ</a></li><li><a class="hover:text-primary transition-colors" data-path="dia-diem" href="#">Cao Nguyên Vân Nam</a></li><li><a class="hover:text-primary transition-colors" data-path="dia-diem" href="#">Rạn San Hô Côn Đảo</a></li><li><a class="hover:text-primary transition-colors" data-path="dia-diem" href="#">Vườn Quốc Gia Phong Nha</a></li><li><a class="hover:text-primary transition-colors" data-path="dia-diem" href="#">Hang Động Tú Làn</a></li></ul></div><div class="lg:col-span-2 space-y-space-md"><h4 class="font-label-lg text-label-lg text-primary uppercase tracking-wider">Trải nghiệm</h4><ul class="space-y-space-sm font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="trai-nghiem" href="#">Trekking Đường Rừng</a></li><li><a class="hover:text-primary transition-colors" data-path="trai-nghiem" href="#">Chèo Kayak Vịnh Hoang</a></li><li><a class="hover:text-primary transition-colors" data-path="trai-nghiem" href="#">Leo Núi &amp; Cắm Trại Đỉnh</a></li><li><a class="hover:text-primary transition-colors" data-path="trai-nghiem" href="#">Nhiếp Ảnh Thiên Nhiên</a></li><li><a class="hover:text-primary transition-colors" data-path="trai-nghiem" href="#">Hành Trình Sinh Tồn</a></li></ul></div><div class="lg:col-span-4 space-y-space-md"><h4 class="font-label-lg text-label-lg text-primary uppercase tracking-wider">Nhận Cẩm Nang Viễn Du</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Đăng ký bản tin hàng tuần để nhận bản đồ cung đường mới, nhật ký thám hiểm và mã ưu đãi độc quyền.</p><div class="flex flex-col sm:flex-row gap-space-sm"><input class="flex-1 px-space-md py-2.5 bg-surface-container-lowest text-on-surface font-body-sm text-body-sm rounded-lg border-0 outline-none focus:ring-2 focus:ring-primary" placeholder="Địa chỉ email của bạn..." type="email"/><button class="px-space-lg py-2.5 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-primary-container transition-all whitespace-nowrap" type="button">Đăng ký</button></div><div class="flex items-center gap-space-md pt-space-xs text-on-surface-variant"><a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-[22px]">public</span></a><a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-[22px]">photo_camera</span></a><a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-[22px]">play_circle</span></a><a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-[22px]">podcasts</span></a></div></div></div><div class="pt-space-lg border-t border-outline-variant/30 flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant font-body-sm text-body-sm"><div>© 2025 TerraVenture Inc. Bản quyền đã được bảo lưu. Giấy phép Lữ hành Quốc tế số 01-928/TCDL.</div><div class="flex items-center gap-space-lg"><span>Chính sách Bảo mật</span><span>Điều khoản Khai thác</span><span>Quy chuẩn Sinh thái</span></div></div></div></footer></body></html>

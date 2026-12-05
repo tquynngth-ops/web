@@ -1,0 +1,232 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #012d1d;
+  --color-primary-container: #1b4332;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #86af99;
+  --color-primary-fixed: #c1ecd4;
+  --color-primary-fixed-dim: #a5d0b9;
+  --color-on-primary-fixed: #002114;
+  --color-on-primary-fixed-variant: #274e3d;
+
+  --color-secondary: #a73918;
+  --color-secondary-container: #fe7952;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #6c1900;
+  --color-secondary-fixed: #ffdbd1;
+  --color-secondary-fixed-dim: #ffb5a0;
+  --color-on-secondary-fixed: #3b0900;
+  --color-on-secondary-fixed-variant: #862201;
+
+  --color-tertiary: #3f1d00;
+  --color-tertiary-container: #5f2f00;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #e39454;
+  --color-tertiary-fixed: #ffdcc4;
+  --color-tertiary-fixed-dim: #ffb780;
+  --color-on-tertiary-fixed: #2f1400;
+  --color-on-tertiary-fixed-variant: #6f3800;
+
+  --color-surface: #fdfae7;
+  --color-surface-bright: #fdfae7;
+  --color-surface-dim: #dddbc8;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f7f4e1;
+  --color-surface-container: #f1eedb;
+  --color-surface-container-high: #ece9d6;
+  --color-surface-container-highest: #e6e3d0;
+  --color-surface-variant: #e6e3d0;
+  --color-surface-tint: #3f6653;
+  --color-on-surface: #1c1c11;
+  --color-on-surface-variant: #414844;
+  --color-inverse-surface: #313124;
+  --color-inverse-on-surface: #f4f1de;
+  --color-inverse-primary: #a5d0b9;
+
+  --color-outline: #717973;
+  --color-outline-variant: #c1c8c2;
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Outfit', sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-cinzel: 'Cinzel', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-surface, #fdfae7);
+    color: var(--color-on-surface, #1c1c11);
+    font-family: var(--font-sans);
+  }
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Typography styles consistent with Stitch specs */
+.font-display-lg {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.font-headline-xl {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+
+.font-headline-lg {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2rem;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+
+.font-headline-md {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.375rem;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+.font-headline-sm {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.font-label-lg {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+  font-weight: 600;
+}
+
+.font-label-md {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.75rem;
+  line-height: 1.35;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+}
+
+.font-label-sm {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.625rem;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+}
+
+.font-serif-story {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-body-lg {
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+.font-body-md {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+
+.font-body-sm {
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+
+/* Margin and spacing helpers */
+.px-margin {
+  padding-left: clamp(1.25rem, 3vw, 2.5rem);
+  padding-right: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.py-space-xl {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.py-space-2xl {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.gap-space-md {
+  gap: 1rem;
+}
+
+.gap-space-lg {
+  gap: 1.5rem;
+}
+
+.gap-space-xl {
+  gap: 2.5rem;
+}
+
+.p-space-sm {
+  padding: 0.5rem;
+}
+
+.p-space-md {
+  padding: 1rem;
+}
+
+.p-space-lg {
+  padding: 1.5rem;
+}
+
+.p-space-xl {
+  padding: 2.5rem;
+}
+
+/* Image sharpening styling like Stitch templates */
+.crisp-img {
+  image-rendering: -webkit-optimize-contrast;
+  filter: contrast(1.06) saturate(1.15) brightness(1.02);
+  transition: filter 0.3s ease, transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.crisp-img:hover {
+  filter: contrast(1.1) saturate(1.2) brightness(1.04);
+}
+
+/* Hide scrollbar for tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

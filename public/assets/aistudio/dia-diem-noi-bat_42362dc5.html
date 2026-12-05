@@ -1,0 +1,1210 @@
+<!DOCTYPE html><html class="light" lang="vi"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Atlas Tương Tác &amp; Bản Đồ Chuyên Khảo Di Sản - Cẩm Nang Du Lịch Di Sản Việt</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&amp;family=Inter:wght@400;500;600&amp;family=Outfit:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-bright": "#fdfae7",
+            "on-tertiary-fixed-variant": "#6f3800",
+            "outline-variant": "#c1c8c2",
+            "background": "#fdfae7",
+            "tertiary-fixed-dim": "#ffb780",
+            "on-primary-container": "#86af99",
+            "inverse-on-surface": "#f4f1de",
+            "secondary-fixed-dim": "#ffb5a0",
+            "surface-container-low": "#f7f4e1",
+            "surface-variant": "#e6e3d0",
+            "on-surface-variant": "#414844",
+            "surface-tint": "#3f6653",
+            "surface-container-highest": "#e6e3d0",
+            "primary": "#012d1d",
+            "on-secondary-fixed-variant": "#862201",
+            "on-primary": "#ffffff",
+            "on-error": "#ffffff",
+            "primary-container": "#1b4332",
+            "tertiary": "#3f1d00",
+            "error": "#ba1a1a",
+            "on-tertiary-container": "#e39454",
+            "on-tertiary-fixed": "#2f1400",
+            "surface-container-high": "#ece9d6",
+            "primary-fixed": "#c1ecd4",
+            "primary-fixed-dim": "#a5d0b9",
+            "inverse-surface": "#313124",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-fixed-variant": "#274e3d",
+            "on-secondary": "#ffffff",
+            "on-secondary-fixed": "#3b0900",
+            "secondary-fixed": "#ffdbd1",
+            "on-surface": "#1c1c11",
+            "tertiary-fixed": "#ffdcc4",
+            "tertiary-container": "#5f2f00",
+            "surface": "#fdfae7",
+            "inverse-primary": "#a5d0b9",
+            "secondary": "#a73918",
+            "surface-dim": "#dddbc8",
+            "outline": "#717973",
+            "surface-container": "#f1eedb",
+            "on-secondary-container": "#6c1900",
+            "secondary-container": "#fe7952",
+            "on-primary-fixed": "#002114",
+            "on-background": "#1c1c11",
+            "on-error-container": "#93000a",
+            "on-tertiary": "#ffffff",
+            "error-container": "#ffdad6"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin-mobile": "1.25rem",
+            "gutter": "1.5rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-2xl": "4rem",
+            "gutter-mobile": "1rem",
+            "margin": "2.5rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "headline-xl-mobile": ["Outfit"],
+            "body-lg": ["Inter"],
+            "display-lg": ["Outfit"],
+            "headline-md": ["Outfit"],
+            "headline-lg-mobile": ["Outfit"],
+            "body-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "headline-xl": ["Outfit"],
+            "headline-lg": ["Outfit"],
+            "label-lg": ["Outfit"],
+            "label-md": ["Outfit"],
+            "label-sm": ["Outfit"],
+            "headline-sm": ["Outfit"],
+            "display-lg-mobile": ["Outfit"]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-family: 'Material Symbols Outlined';
+      font-weight: normal;
+      font-style: normal;
+      font-size: 24px;
+      line-height: 1;
+      letter-spacing: normal;
+      text-transform: none;
+      display: inline-block;
+      white-space: nowrap;
+      word-wrap: normal;
+      direction: ltr;
+      -webkit-font-feature-settings: 'liga';
+      -webkit-font-smoothing: antialiased;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background-color: #c1c8c2;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="bg-[#f9fbfa] text-[#111815] min-h-screen flex flex-col" style="font-family: &quot;Be Vietnam Pro&quot;, &quot;Noto Sans&quot;, sans-serif;">
+<!-- Shared TopNavBar Anchor Integration -->
+<div class="relative flex w-full flex-col bg-[#f9fbfa] group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-6 md:px-12 lg:px-20 xl:px-40 flex flex-1 justify-center py-4">
+<div class="layout-content-container flex flex-col max-w-[1360px] w-full flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#eaf0ee] pb-4">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-[#111815]">
+<div class="size-7 text-[#1b4332] flex items-center justify-center">
+<svg class="w-full h-full" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z" fill="currentColor" fill-rule="evenodd"></path>
+<path clip-rule="evenodd" d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-[#111815] text-lg font-bold leading-tight tracking-[-0.015em]">Cẩm Nang Du Lịch Di Sản Việt</h2>
+</div>
+<div class="hidden lg:flex items-center gap-7">
+<a class="text-[#1b4332] font-bold text-sm leading-normal border-b-2 border-[#1b4332] pb-0.5" href="#">Bản Đồ Di Sản</a>
+<a class="text-[#5f8676] hover:text-[#111815] transition-colors text-sm font-medium leading-normal" href="#">Khám Phá</a>
+<a class="text-[#5f8676] hover:text-[#111815] transition-colors text-sm font-medium leading-normal" href="#">Lịch Trình</a>
+<a class="text-[#5f8676] hover:text-[#111815] transition-colors text-sm font-medium leading-normal" href="#">Cộng Đồng</a>
+<a class="text-[#5f8676] hover:text-[#111815] transition-colors text-sm font-medium leading-normal" href="#">Cẩm Nang</a>
+</div>
+</div>
+<div class="flex flex-1 justify-end items-center gap-4">
+<label class="hidden sm:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-[#5f8676] flex border-none bg-[#eaf0ee] items-center justify-center pl-3 pr-1 rounded-l-lg" data-icon="search" data-size="20px" data-weight="regular">
+<span class="material-symbols-outlined text-[20px] text-[#5f8676]">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111815] focus:outline-0 focus:ring-0 border-none bg-[#eaf0ee] focus:border-none h-full placeholder:text-[#5f8676] px-3 rounded-l-none pl-1 text-sm font-normal" placeholder="Tìm tên di sản, vùng miền..." value="">
+</div>
+</label>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-[#1b4332] hover:bg-[#123124] text-[#f9fbfa] text-sm font-bold shadow-sm transition-all">
+<span class="truncate">Lập Lịch Trình</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border border-[#d5e1dc] shadow-sm" data-alt="Portrait avatar of a Vietnamese cultural heritage explorer wearing a beige expedition vest with subtle brass compass pin, natural warm ambient lighting, high contrast crisp photography against antique parchment background." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCklnGuKibRLHZ-qn1ANeoF-X4FHCLpa5ZldI1Ja0_oNRb0S3fN3_Yw5sVGQwkxIzLQqQJqwH7A7_qWVLebCBpk2W9y1qrxyQD8d3OJBoisCs4o6Zu0FtegFPsrqrMt2MxMCwuE2EVSeQxQt4GHJg8AzKawqqNttArlaFqWGQ01FbBqll-W8SJQ2DAJaPaBDm-crsRIyIlWBeJSOheksTklQqRyBjgem0dIk6i2JCpLJ2UCtEnpzP7X&quot;);"></div>
+</div>
+</header>
+<!-- Headline Banner Section -->
+<div class="flex flex-wrap items-end justify-between gap-4 pt-6 pb-4">
+<div class="flex min-w-72 flex-col gap-2 max-w-3xl">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#eaf0ee] text-[#1b4332] border border-[#d5e1dc]">
+<span class="size-2 rounded-full bg-[#1b4332] animate-pulse"></span>
+                  Hệ Tri Thức Địa Lý &amp; Bản Đồ Chuyên Khảo
+                </span>
+<span class="text-xs text-[#5f8676] font-medium">Cập nhật Q2/2025</span>
+</div>
+<h1 class="text-[#111815] text-3xl sm:text-4xl lg:text-5xl font-black leading-tight tracking-[-0.033em]">
+                Atlas Tương Tác &amp; Bản Đồ Chuyên Khảo Di Sản
+              </h1>
+<p class="text-[#5f8676] text-base font-normal leading-relaxed">
+                Hệ thống 60+ tọa độ văn hóa lịch sử, đỉnh đèo đại ngàn và hải đảo nguyên sơ được số hóa toàn diện phục vụ lữ khách đam mê chiều sâu bản sắc Việt.
+              </p>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex items-center gap-2 cursor-pointer rounded-lg h-10 px-4 bg-[#eaf0ee] hover:bg-[#dce6e2] text-[#111815] text-sm font-bold transition-all border border-[#d5e1dc]">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+<span class="">Tải Bản Đồ Offline</span>
+</button>
+<button class="flex items-center gap-2 cursor-pointer rounded-lg h-10 px-4 bg-[#1b4332] text-white text-sm font-bold hover:bg-[#153628] transition-all shadow-sm">
+<span class="material-symbols-outlined text-[18px]">share</span>
+<span class="hidden sm:inline">Chia Sẻ Atlas</span>
+</button>
+</div>
+</div>
+<!-- Major Category Tabs -->
+<div class="border-b border-[#d5e1dc] mt-2 mb-6 overflow-x-auto custom-scrollbar">
+<div class="flex gap-4 sm:gap-8 min-w-[680px]">
+<button class="flex flex-col items-center justify-center border-b-[3px] border-b-[#1b4332] text-[#111815] pb-3 pt-2 text-sm font-bold tracking-[0.015em] transition-colors">
+<span class="">Tất Cả 60+ Điểm</span>
+</button>
+<button class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent hover:border-b-[#5f8676] text-[#5f8676] hover:text-[#111815] pb-3 pt-2 text-sm font-bold tracking-[0.015em] transition-colors">
+<span class="">🏛️ Di Sản Văn Hóa UNESCO &amp; Lịch Sử</span>
+</button>
+<button class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent hover:border-b-[#5f8676] text-[#5f8676] hover:text-[#111815] pb-3 pt-2 text-sm font-bold tracking-[0.015em] transition-colors">
+<span class="">⛰️ Đại Ngàn &amp; Đỉnh Núi Hùng Vĩ</span>
+</button>
+<button class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent hover:border-b-[#5f8676] text-[#5f8676] hover:text-[#111815] pb-3 pt-2 text-sm font-bold tracking-[0.015em] transition-colors">
+<span class="">🌊 Biển Đảo &amp; Vịnh San Hô</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Explorer & Split View Layout -->
+<main class="flex-1 w-full max-w-[1360px] mx-auto px-4 sm:px-6 md:px-12 lg:px-20 pb-16">
+<!-- Top Interactive Visual Map Strip -->
+<div class="relative w-full rounded-2xl overflow-hidden border border-[#d5e1dc] shadow-sm mb-10 bg-surface-container-high">
+<div class="relative w-full h-[320px] sm:h-[400px] bg-cover bg-center" data-alt="An intricately detailed topographic parchment-style cartographic map of Vietnam with highlighted cultural pinpoints across Hanoi, Hue, Hoi An, Fansipan, Phong Nha, Ha Long Bay, and Con Dao in golden ochre and deep hunter green lines with vintage relief shading." data-location="Vietnam" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBfxSuRDoZ5BvoFXxoB5wHXG08IJN5ZG9w1isi_96e3JkoeSzLK2w9WrgLurtVnCwQIHggvXfpoJViQLBBPux5SDsGfDgpXSbFGR9KLaUW8WvpqPYgLOV_tl-CcHosm5EEogU2ug-TKjeA5fDAgsvfkhql5HoqQXB0JEQBoqoUaD44s2g_8YXp2MP6KPdhAlJjZdIGTp98AaQTACzphL4lmKtOiT8i7QWh63qIU5myNihakpveclCGi&quot;);">
+<!-- Cartographic Overlay with Interactive Floating Hotspots -->
+<div class="absolute inset-0 bg-gradient-to-t from-[#012d1d]/85 via-[#012d1d]/30 to-transparent flex flex-col justify-between p-6 sm:p-8">
+<div class="flex items-center justify-between">
+<div class="bg-surface/90 backdrop-blur-md px-3.5 py-1.5 rounded-lg border border-outline-variant/60 shadow-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-[#1b4332] text-sm" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="text-xs font-semibold text-primary">Tọa độ 8°10'B – 23°23'B | Toàn Cảnh Quốc Gia Di Sản</span>
+</div>
+<div class="flex items-center gap-2 bg-[#ffffff]/90 backdrop-blur-md px-3 py-1 rounded-lg text-xs font-medium text-[#111815] border border-outline-variant/40">
+<span class="size-2 rounded-full bg-[#fe7952]"></span>
+<span class="">24 Tọa Độ Trọng Điểm Đang Xem</span>
+</div>
+</div>
+<!-- Interactive Micro Points Simulation across Map -->
+<div class="hidden md:block relative w-full h-32 pointer-events-none">
+<!-- Point 1: Fansipan -->
+<div class="absolute top-2 left-[20%] pointer-events-auto group cursor-pointer">
+<div class="flex items-center gap-1.5 bg-surface-container-lowest/95 backdrop-blur-sm px-2.5 py-1 rounded-full shadow-md border border-[#c1c8c2] text-xs font-bold text-[#1b4332] hover:scale-105 transition-all">
+<span class="material-symbols-outlined text-[14px] text-[#fe7952]">landscape</span>
+                Fansipan 3.143m
+              </div>
+</div>
+<!-- Point 2: Ha Long -->
+<div class="absolute top-8 left-[35%] pointer-events-auto group cursor-pointer">
+<div class="flex items-center gap-1.5 bg-surface-container-lowest/95 backdrop-blur-sm px-2.5 py-1 rounded-full shadow-md border border-[#c1c8c2] text-xs font-bold text-[#1b4332] hover:scale-105 transition-all">
+<span class="material-symbols-outlined text-[14px] text-teal-600">water</span>
+                Vịnh Hạ Long
+              </div>
+</div>
+<!-- Point 3: Cố Đô Huế -->
+<div class="absolute top-16 left-[50%] pointer-events-auto group cursor-pointer">
+<div class="flex items-center gap-1.5 bg-surface-container-lowest/95 backdrop-blur-sm px-2.5 py-1 rounded-full shadow-md border border-[#c1c8c2] text-xs font-bold text-[#1b4332] hover:scale-105 transition-all">
+<span class="material-symbols-outlined text-[14px] text-[#a73918]">temple_buddhist</span>
+                Cố Đô Huế
+              </div>
+</div>
+<!-- Point 4: Phú Quốc -->
+<div class="absolute bottom-4 left-[75%] pointer-events-auto group cursor-pointer">
+<div class="flex items-center gap-1.5 bg-surface-container-lowest/95 backdrop-blur-sm px-2.5 py-1 rounded-full shadow-md border border-[#c1c8c2] text-xs font-bold text-[#1b4332] hover:scale-105 transition-all">
+<span class="material-symbols-outlined text-[14px] text-blue-600">sailing</span>
+                Đảo Ngọc Phú Quốc
+              </div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 text-white">
+<div>
+<p class="text-xs uppercase tracking-widest text-[#a5d0b9] font-semibold mb-1">Hệ Thống Trực Quan Hóa Không Gian</p>
+<h2 class="text-xl sm:text-2xl font-bold tracking-tight">Khám Phá Chi Tiết Theo 3 Trụ Cột Tự Nhiên &amp; Văn Hóa</h2>
+</div>
+<div class="flex gap-2">
+<button class="bg-[#ffffff]/20 hover:bg-[#ffffff]/30 text-white backdrop-blur-md px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-all">
+<span class="material-symbols-outlined text-[16px]">layers</span>
+                Đổi Lớp Bản Đồ Vệ Tinh
+              </button>
+<button class="bg-[#1b4332] hover:bg-[#274e3d] text-white px-3.5 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1.5 shadow-sm transition-all">
+<span class="material-symbols-outlined text-[16px]">fullscreen</span>
+                Mở Toàn Màn Hình
+              </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Grid: Sidebar Filters + Atlas Destination Cards -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Left Column: Filter Sidebar (Split-screen explorer style) -->
+<aside class="lg:col-span-3 bg-surface-container-lowest border border-[#d5e1dc] rounded-2xl p-5 shadow-sm sticky top-6">
+<div class="flex items-center justify-between pb-4 border-b border-[#eaf0ee]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#1b4332] text-[20px]">filter_alt</span>
+<h3 class="font-bold text-[#111815] text-base">Bộ Lọc Chuyên Sâu</h3>
+</div>
+<button class="text-xs text-[#5f8676] hover:text-[#1b4332] font-semibold underline underline-offset-2">Đặt lại</button>
+</div>
+<form class="space-y-6 pt-4" onsubmit="event.preventDefault();">
+<!-- Filter 1: Vùng Miền -->
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-[#1b4332] mb-2.5">
+              Vùng Miền Đất Nước
+            </label>
+<div class="space-y-1.5">
+<label class="flex items-center gap-2.5 text-xs text-[#111815] cursor-pointer hover:bg-[#f9fbfa] p-1.5 rounded-md">
+<input checked="" class="rounded border-outline text-[#1b4332] focus:ring-0" type="checkbox">
+<span class="">Miền Bắc (Tây Bắc &amp; Đông Bắc)</span>
+<span class="ml-auto text-[#5f8676] font-medium">24</span>
+</label>
+<label class="flex items-center gap-2.5 text-xs text-[#111815] cursor-pointer hover:bg-[#f9fbfa] p-1.5 rounded-md">
+<input checked="" class="rounded border-outline text-[#1b4332] focus:ring-0" type="checkbox">
+<span class="">Miền Trung &amp; Duyên Hải Cực Nam</span>
+<span class="ml-auto text-[#5f8676] font-medium">21</span>
+</label>
+<label class="flex items-center gap-2.5 text-xs text-[#111815] cursor-pointer hover:bg-[#f9fbfa] p-1.5 rounded-md">
+<input checked="" class="rounded border-outline text-[#1b4332] focus:ring-0" type="checkbox">
+<span class="">Tây Nguyên Đại Ngàn</span>
+<span class="ml-auto text-[#5f8676] font-medium">9</span>
+</label>
+<label class="flex items-center gap-2.5 text-xs text-[#111815] cursor-pointer hover:bg-[#f9fbfa] p-1.5 rounded-md">
+<input checked="" class="rounded border-outline text-[#1b4332] focus:ring-0" type="checkbox">
+<span class="">Nam Bộ &amp; Quần Đảo Xa</span>
+<span class="ml-auto text-[#5f8676] font-medium">12</span>
+</label>
+</div>
+</div>
+<!-- Filter 2: Cấp Bảo Tồn & Danh Hiệu -->
+<div class="border-t border-[#eaf0ee] pt-4">
+<label class="block text-xs font-bold uppercase tracking-wider text-[#1b4332] mb-2.5">
+              Cấp Bảo Tồn &amp; Danh Hiệu
+            </label>
+<div class="space-y-1.5">
+<label class="flex items-center gap-2.5 text-xs text-[#111815] cursor-pointer hover:bg-[#f9fbfa] p-1.5 rounded-md">
+<input checked="" class="text-[#1b4332] focus:ring-0" name="conservation" type="radio">
+<span class="">Tất Cả Cấp Bậc</span>
+</label>
+<label class="flex items-center gap-2.5 text-xs text-[#111815] cursor-pointer hover:bg-[#f9fbfa] p-1.5 rounded-md">
+<input class="text-[#1b4332] focus:ring-0" name="conservation" type="radio">
+<span class="">Di Sản Thế Giới UNESCO</span>
+</label>
+<label class="flex items-center gap-2.5 text-xs text-[#111815] cursor-pointer hover:bg-[#f9fbfa] p-1.5 rounded-md">
+<input class="text-[#1b4332] focus:ring-0" name="conservation" type="radio">
+<span class="">Di Tích Quốc Gia Đặc Biệt</span>
+</label>
+<label class="flex items-center gap-2.5 text-xs text-[#111815] cursor-pointer hover:bg-[#f9fbfa] p-1.5 rounded-md">
+<input class="text-[#1b4332] focus:ring-0" name="conservation" type="radio">
+<span class="">Vườn Quốc Gia &amp; Khu Sinh Quyển</span>
+</label>
+</div>
+</div>
+<!-- Filter 3: Mùa Lý Tưởng -->
+<div class="border-t border-[#eaf0ee] pt-4">
+<label class="block text-xs font-bold uppercase tracking-wider text-[#1b4332] mb-2.5">
+              Thời Gian Khám Phá Lý Tưởng
+            </label>
+<div class="grid grid-cols-2 gap-2 text-xs">
+<button class="py-2 px-2.5 rounded-lg border border-[#1b4332] bg-[#1b4332] text-white font-medium text-center" type="button">
+                Mọi Mùa
+              </button>
+<button class="py-2 px-2.5 rounded-lg border border-[#d5e1dc] bg-white text-[#111815] hover:border-[#1b4332] font-medium text-center" type="button">
+                Xuân (T1 - T3)
+              </button>
+<button class="py-2 px-2.5 rounded-lg border border-[#d5e1dc] bg-white text-[#111815] hover:border-[#1b4332] font-medium text-center" type="button">
+                Hạ (T4 - T7)
+              </button>
+<button class="py-2 px-2.5 rounded-lg border border-[#d5e1dc] bg-white text-[#111815] hover:border-[#1b4332] font-medium text-center" type="button">
+                Thu - Đông (T8 - T12)
+              </button>
+</div>
+</div>
+<!-- Filter 4: Địa Hình & Thể Loại -->
+<div class="border-t border-[#eaf0ee] pt-4">
+<label class="block text-xs font-bold uppercase tracking-wider text-[#1b4332] mb-2.5">
+              Địa Hình &amp; Đặc Tuyến
+            </label>
+<div class="flex flex-wrap gap-1.5">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs bg-[#eaf0ee] text-[#111815] font-medium cursor-pointer hover:bg-[#d5e1dc]">Quần thể kiến trúc</span>
+<span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs bg-[#eaf0ee] text-[#111815] font-medium cursor-pointer hover:bg-[#d5e1dc]">Đỉnh cao trên 2000m</span>
+<span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs bg-[#eaf0ee] text-[#111815] font-medium cursor-pointer hover:bg-[#d5e1dc]">Hang động karst</span>
+<span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs bg-[#eaf0ee] text-[#111815] font-medium cursor-pointer hover:bg-[#d5e1dc]">Vịnh biển đảo</span>
+<span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs bg-[#eaf0ee] text-[#111815] font-medium cursor-pointer hover:bg-[#d5e1dc]">Phi vật thể nhân loại</span>
+</div>
+</div>
+<!-- Direct Apply Button -->
+<button class="w-full bg-[#1b4332] hover:bg-[#153628] text-white py-2.5 rounded-lg font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-1.5 shadow-sm transition-all" type="submit">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+            Áp Dụng Bộ Lọc (66 Địa Điểm)
+          </button>
+</form>
+<!-- Weather / Quick Field Guide Widget -->
+<div class="mt-6 pt-5 border-t border-[#eaf0ee] bg-[#f9fbfa] rounded-xl p-3.5 border border-[#d5e1dc]">
+<div class="flex items-center gap-2 text-xs font-bold text-[#1b4332] mb-1.5">
+<span class="material-symbols-outlined text-[16px]">notifications_active</span>
+            Khuyến Cáo Khí Hậu Hiện Tại
+          </div>
+<p class="text-xs text-[#5f8676] leading-relaxed">
+            Mùa leo núi Tây Bắc và lặn biển miền Trung đang bước vào chu kỳ khí hậu tối ưu nhất năm.
+          </p>
+</div>
+</aside>
+<!-- Right Column: Grouped Sections & Destination Cards -->
+<section class="lg:col-span-9 space-y-12">
+<!-- ================= GROUP 1: DI SẢN VĂN HÓA & LỊCH SỬ ================= -->
+<div class="space-y-5" id="heritage-cultural">
+<div class="flex items-center justify-between border-b-2 border-[#1b4332] pb-3">
+<div class="flex items-center gap-3">
+<span class="size-9 rounded-lg bg-[#1b4332] text-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]">account_balance</span>
+</span>
+<div>
+<h2 class="text-xl sm:text-2xl font-bold text-[#111815] tracking-tight">1. Di Sản Văn Hóa &amp; Lịch Sử Hào Hùng</h2>
+<p class="text-xs sm:text-sm text-[#5f8676]">Thành quách triều đại, đô thị cổ xưa và dòng chảy âm nhạc bác học ngàn năm</p>
+</div>
+</div>
+<span class="text-xs font-bold text-[#1b4332] bg-[#eaf0ee] px-2.5 py-1 rounded-md hidden sm:inline-block">7 Địa Điểm Trọng Điểm</span>
+</div>
+<!-- Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+<!-- Card 1: Cố Đô Huế -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWvdnENVqMeSUDKwehX777NNssxh7spzeK8Uh7H8vMYeGT3t3GOQbrVSESD4Eiy4FWNKQtn4uXjX8FmBteyB9bSqSMS0hGKiBgeoLkCZCzU-UGQyCRywxcQGwsWx7kNsVaqP1fDEX25Vb3CNLuq318rXbvSWoeiVb69RZNPDiuwa1IQCHAtRzkS9s5ixMxV5J3vxtIaYDo8_HgAPVGB5UZD9jszpQdPzH37N_BddmbROPSt75_YXmMUMWLMYMrSoc-RQ" alt="Quần Thể Di Tích Cố Đô Huế &amp; Nhã Nhạc" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#1b4332]/90 backdrop-blur-sm text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified</span> UNESCO 1993
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> Quanh năm
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Thừa Thiên Huế</span>
+<span class="font-mono">16.4698° B, 107.5796° Đ</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Quần Thể Di Tích Cố Đô Huế &amp; Nhã Nhạc
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Trung tâm quyền lực triều Nguyễn với hệ thống hoàng thành, lăng tẩm hoàng gia và di sản âm nhạc cung đình đầu tiên được UNESCO tôn vinh.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Di tích Quốc gia ĐB</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 2: Phố Cổ Hội An -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida/AEtjO1WVMugBLNplzOTIqM_c4VRO2AABZ7PidhYOLKlX-0MhAvRU6s6iKR9AieDqB5f4R8V1Sxa0hkIKxK1iLLR0TlzZiU8Zq8WFfdKUzTAGck6cK57Y3UKrdX225SH_6zJ8XNh7r5I8GKBbOOXGkEvtMFzyRdVD0AMsy0qygtQjuTL4Diguj8zLfJAlxuRrflH_LwUNqgg_dJ26-ENFqtgmfoFSpzhXefzIvORgBYIj6bFJIiLu0fBWxcQMwQ" alt="Đô Thị Cổ Hội An" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#1b4332]/90 backdrop-blur-sm text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified</span> UNESCO 1999
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T2 - T8
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Quảng Nam</span>
+<span class="font-mono">15.8801° B, 108.3380° Đ</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Đô Thị Cổ Hội An
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Thương cảng quốc tế sầm uất thế kỷ 16-17 với quần thể nhà gỗ, hội quán người Hoa và Chùa Cầu bảo tồn nguyên bản.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Thương Cảng Di Sản</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 3: Thánh Địa Mỹ Sơn -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7CFKtVcaiOKeK0WZikVSLs7GQY5U1NbF3fDlnMJG8dUDW0pm4DGPmkvNWPFfk9yklIyK5-gTODMczMGvEa8LRPHDkj5hTI3lwbcZPO3RfvYDa_ozHLJOrQKe954tGMkcDwr2Mf3Md_ZyAPaUrU-yACvj_jIouoRng0EmxABr67xbyWwDqvbrLsH1Qklfs8WVTS2waAFfVyG5K4KmtppuSSz-XCzrBFvSAbioRCNOZwKxpQSxYm05DjDPWddzzpXbA_Q" alt="Thánh Địa Mỹ Sơn" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#1b4332]/90 backdrop-blur-sm text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified</span> UNESCO 1999
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T2 - T9
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Duy Xuyên, Quảng Nam</span>
+<span class="font-mono">15.7981° B, 108.1245° Đ</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Thánh Địa Mỹ Sơn
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Tổ hợp hơn 70 công trình đền tháp Chăm Pa huyền bí ẩn mình giữa thung lũng núi Chúa với kỹ thuật nung gạch bí truyền.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Văn Hóa Champa</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 4: Hoàng Thành Thăng Long -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBr1XuNejCiwDZ_78YhkH1H-HPwXVcwvld_QuUJI9DP1oV00VfCBbJusyWpdqTshH7Kj-UunIE312BYWXPs8Trlu1CgoXsbLK-OZue7TsJng4Ywe8xT1ejaUAQWI2i9FOVWOZY8WF8T36GMCxYzf6yaqPLIGWwwphhRxlw6gekUVB7nN3YzASWbxJIActH-ctgxHrQ23ge61Mx6DdNvCixh-NALF3JOF2wKUyThN4FiH6XkpwXXlPdcftcjThLpeL664A" alt="Hoàng Thành Thăng Long" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#1b4332]/90 backdrop-blur-sm text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified</span> UNESCO 2010
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T9 - T4
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Ba Đình, Hà Nội</span>
+<span class="font-mono">21.0366° B, 105.8398° Đ</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Hoàng Thành Thăng Long
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Trung tâm quyền lực chính trị liên tục suốt 13 thế kỷ, lưu giữ các tầng văn hóa khảo cổ học đồ sộ qua các triều Lý - Trần - Lê.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Kinh Đô Cổ Đại</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 5: Thành Nhà Hồ -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAN6MxAs_7bNxnsYODYQGohkw5fj-QG76c5nnRYYcqviKxvOf2G4nX00bZFeKCCWUj94qDsKTfkADre0Z3usOrMTlsH01wDgmH2V27goksLM3CGM6CUwN-s34Fdfewmf_RCmjgpveoZu5E4nrOw2bJVs55vNaP5JtNXL0i3k1PGlfayZqjBYXF2kmX1D9hOTGCYEGiazYWZ_Ix8hykjOYpVrhYUzpYVN-XnxJkaejXShyxehfm_ymR93aqFMhYX0JvDmQ" alt="Thành Nhà Hồ (Tây Đô)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#1b4332]/90 backdrop-blur-sm text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified</span> UNESCO 2011
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T10 - T4
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Vĩnh Lộc, Thanh Hóa</span>
+<span class="font-mono">20.0782° B, 105.6075° Đ</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Thành Nhà Hồ (Tây Đô)
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Kiệt tác kinh thành đá độc nhất vô nhị tại Đông Nam Á, ghép bằng các khối đá vôi nặng hàng chục tấn không cần chất kết dính.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Thành Đá Độc Bản</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 6: Không Gian Văn Hóa Cồng Chiêng Tây Nguyên -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxh5EEuIpx4giQGr4-vEnp_2ne4ocIXC1fblkLsy-t5I4zxZbTSitVfhM5MNGD_1jMHWeSABY7BGihDHlaI5jWEtBwmy_DYnEkd5IMlna2W6FoWDJB-kklfOxP4DHGyQMxpSutDmbnYFTvqpFM2CfRm_C9Em76D2EX3g9pWuyGE2y75Euf9eHbcMSNBQcWF4EdKPCIecG60NszrQbU88AEILNXWVbfnghaINKbOdkVnhTbzV17gjjtRoC18nPyNO0-0Q" alt="Không Gian Cồng Chiêng Tây Nguyên" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#a73918] text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">music_note</span> UNESCO Phi Vật Thể
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T11 - T3
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Gia Lai, Đắk Lắk, Kon Tum</span>
+<span class="font-mono">Tây Nguyên</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Không Gian Cồng Chiêng Tây Nguyên
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Kiệt tác truyền khẩu và phi vật thể của nhân loại gắn liền với đời sống tâm linh, nhà rông và nghi lễ các bộ tộc đại ngàn.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Di Sản Âm Nhạc</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= GROUP 2: THIÊN NHIÊN NÚI RỪNG KỲ VĨ ================= -->
+<div class="space-y-5 pt-6" id="mountains-wilderness">
+<div class="flex items-center justify-between border-b-2 border-[#1b4332] pb-3">
+<div class="flex items-center gap-3">
+<span class="size-9 rounded-lg bg-[#1b4332] text-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]">filter_hdr</span>
+</span>
+<div>
+<h2 class="text-xl sm:text-2xl font-bold text-[#111815] tracking-tight">2. Thiên Nhiên Núi Rừng Kỳ Vĩ &amp; Đại Ngàn</h2>
+<p class="text-xs sm:text-sm text-[#5f8676]">Hẻm vực sâu thẳm, nóc nhà Đông Dương, hang động karst và dãy Hoàng Liên</p>
+</div>
+</div>
+<span class="text-xs font-bold text-[#1b4332] bg-[#eaf0ee] px-2.5 py-1 rounded-md hidden sm:inline-block">6 Đỉnh &amp; Rừng Trọng Điểm</span>
+</div>
+<!-- Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+<!-- Card 1: Fansipan -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvFhswlr0LxQWVOD-V7k49aa2P3Ce9KOL1vD0Dutv58OCCoLC1XN88jqlRFAYZjEEl_1Pwciaz_cS5T8oMMCpFsXNo8jIl2-RWpj5kFh3Wt0hT0TyFxK4LzPx7BHb7s5zsvDu9C5uU5cN4Lw8tlRyk4OcXGEltoO7RgZ8B8pGNA6j3y3Wp21mIYBg_jdAv79YWfgNKFLqL_Y_2yEtGX1FJHyHzpMpWcR-DJyO98dj44GjjDbW39WpuDGHnfgTOzaoRWA" alt="Đỉnh Fansipan - Nóc Nhà Đông Dương" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#012d1d] text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">altitude</span> Cao 3.143m
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T10 - T4
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Sa Pa, Lào Cai</span>
+<span class="font-mono">22.3033° B, 103.7753° Đ</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Đỉnh Fansipan - Nóc Nhà Đông Dương
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Đỉnh núi cao nhất ba nước Đông Dương thuộc dãy Hoàng Liên Sơn, nơi hội tụ biển mây bồng bềnh và hệ thực vật ôn đới quý hiếm.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Trekking &amp; Cáp treo</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 2: Cao nguyên đá Đồng Văn & Mã Pí Lèng -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida/AEtjO1VbwjTyjsNJ-jJPIMncuFrIeO0-u6M8TeYfZFJDr0ySzWuNVrEkNXu92UGAmrpxGsYGfP13MxRnwapAO-Kj0c1vkwKpvaPDVoAA_sZSB2cIxpGyMhrkScsdzk8FPanUC5HQB6L_Kp5apVunHk7En_U6lq4YwcWJLlji0xkG9rZU-tcv96UMvfDNe7J6YOVkgm4d1dQG2pd5uYDcTyfH24VHqfNggoByeSQrND1TL-fIWMnnR-NIKikuGts" alt="Cao Nguyên Đá Đồng Văn &amp; Đèo Mã Pí Lèng" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#1b4332]/90 backdrop-blur-sm text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">public</span> UNESCO Geopark
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T9 - T12
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Đồng Văn &amp; Mèo Vạc, Hà Giang</span>
+<span class="font-mono">23.2386° B, 105.3614° Đ</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Cao Nguyên Đá Đồng Văn &amp; Đèo Mã Pí Lèng
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Công viên địa chất toàn cầu với hẻm Tu Sản sâu nhất Đông Nam Á, dòng Nho Quế màu ngọc bích và đệ nhất hùng quan hiểm trở.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Đệ Nhất Đèo Bắc Bộ</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 3: Rừng nguyên sinh Phong Nha - Kẻ Bàng -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida/AEtjO1Xk5uuAVDvsAh5zVb2ilzT5PaJHxcke0M_rNVI2qjF15ImPHsaecYG4tp8d-pboODrMgPH34Ll9B6ffUnvvrsdDH-jS78ILUGOSGjrjLRLZh1lEWW6Pz2nfCjInrdv26TlAjtF5-M2YQoQm7dUQero7nZx1pEFmKuHhBY2aMkatZnPKmJC4xgm2xX9fF5Q0sNkb1VHV20ZkGJgiC7zHqdVSoJQh_p6MWTJZztcUEqXEeVE_8IGGQpUGzvo" alt="Rừng Phong Nha - Kẻ Bàng &amp; Kỳ Quan Hang Động" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#1b4332]/90 backdrop-blur-sm text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified</span> UNESCO 2003
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T3 - T8
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Bố Trạch, Quảng Bình</span>
+<span class="font-mono">17.5855° B, 106.2847° Đ</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Rừng Phong Nha - Kẻ Bàng &amp; Kỳ Quan Hang Động
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Vương quốc hang động thế giới sở hữu Sơn Đoòng, Én, Thiên Đường nằm giữa vùng đá vôi cổ sinh hơn 400 triệu năm tuổi.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Di Sản Thiên Nhiên</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 4: Bạch Mộc Lương Tử (Kỳ Quan San) -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida/AEtjO1UvEeSHcLHRgov3RqJP56OotSz4d6vNogAhoFjEWIeByPrmJHxcXjyqIfo_AGfiiq3nh2KiAtu_58gb9q_XA93lzYEcqjIx5EiQipIxLZSQ-JvJmZJflaAb2LdSYTUBdFrQY9ujdzFuBOUxF_lWWC864rUWsAvKuPxkQhUZ0usl8hkOBcdMK4VknN8vUns3Rq94021cOf81lI-f8o7MUynm5pc9ilqRHZLJgtCQ9ydOYnwjhRg4IPQAkQ" alt="Đại Đỉnh Bạch Mộc Lương Tử (Kỳ Quan San)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#012d1d] text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">altitude</span> Cao 3.046m
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T10 - T4
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Lào Cai - Lai Châu</span>
+<span class="font-mono">3.046m Elevation</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Đại Đỉnh Bạch Mộc Lương Tử (Kỳ Quan San)
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Đỉnh núi săn mây huyền thoại sở hữu đồi Muối nguyên sơ, những vách đá dựng đứng và khu rừng trúc già ma mị.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Cung Trekking Khó</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 5: Núi Bà Đen Tây Ninh -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida/AEtjO1WbboN5MKKkVhePZ5M9KHrhKWWCkrl2YJbmokIaqJi8avzfo3JTLzfBtIWlB3WyyoOXqfqWmt8CGfjavkX7bkeY_miR5-gCseS48FVwQecF6tC1zBSOjhNXBgpOUexiQU3PAtkTg__A-B0YbvapuGP_ZNdcg0Ook4Y8t_o5y6ZrjJEdEBECxbsUh2G8hCMpzLBKuS1vpV1G5fjPfDiac-ell2nPopFm3qx_KFphD-yxTFleVp_nODtanw" alt="Núi Bà Đen - Nóc Nhà Nam Bộ" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#012d1d] text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">altitude</span> Cao 986m
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> Quanh năm
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Thạnh Tân, Tây Ninh</span>
+<span class="font-mono">11.3789° B, 106.1683° Đ</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Núi Bà Đen - Nóc Nhà Nam Bộ
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Ngọn núi lửa đã tắt sừng sững giữa đồng bằng Nam Bộ, trung tâm hành hương tâm linh linh thiêng với tượng Phật Bà bằng đồng cao kỷ lục.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Tâm Linh Nam Bộ</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 6: Dãy Hoàng Liên Sơn -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida/AEtjO1VAAn7tqKLR5p09MIy0fZXKgQNzjDspYX4RUKGPfZqLKgGaTV37LQyszEbfOQfxCZo9PIintHsigaT0WKmpmg4ZNfrGcYQTPMrfMCxOHK_MbIG8Xv9e1R75wf18wHW8tn-zwNkA2OVhnZOdb3A_WPEh8XRdp-Ms1a25Fja8NRTrnT3x1lkSPHqu7-7FW7nUrCfa01P5daTzUEHAh4r_f7zlgJH80mLAM5EIVl9dB6yGzVUIs03NIi0rp-g" alt="Dãy Núi Hùng Vĩ Hoàng Liên Sơn" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#1b4332]/90 backdrop-blur-sm text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">park</span> Vườn Di Sản ASEAN
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T9 - T11
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Lào Cai - Yên Bái</span>
+<span class="font-mono">Vườn Quốc Gia</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Dãy Núi Hùng Vĩ Hoàng Liên Sơn
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Hệ thống núi non trùng điệp chứa đựng thảm rừng đỗ quyên cổ thụ, thung lũng ruộng bậc thang kỳ vĩ và đa dạng sinh học độc đáo.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Rừng Sinh Thái</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= GROUP 3: DANH THẮNG BIỂN ĐẢO THUẦN KHIẾT ================= -->
+<div class="space-y-5 pt-6" id="islands-coasts">
+<div class="flex items-center justify-between border-b-2 border-[#1b4332] pb-3">
+<div class="flex items-center gap-3">
+<span class="size-9 rounded-lg bg-[#1b4332] text-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]">tsunami</span>
+</span>
+<div>
+<h2 class="text-xl sm:text-2xl font-bold text-[#111815] tracking-tight">3. Danh Thắng Biển Đảo Thuần Khiết</h2>
+<p class="text-xs sm:text-sm text-[#5f8676]">Hải đảo tiền tiêu linh thiêng, rạn san hô Nam đảo và những vùng vịnh ngọc bích</p>
+</div>
+</div>
+<span class="text-xs font-bold text-[#1b4332] bg-[#eaf0ee] px-2.5 py-1 rounded-md hidden sm:inline-block">7 Tọa Độ Biển Đảo</span>
+</div>
+<!-- Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+<!-- Card 1: Vịnh Hạ Long & Cát Bà -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida/AEtjO1Un7Agcmnx7N67BcvcRCn45GaPittChY07XOiyslB0Fwv7UzQ__kujkutbfDUpss48g-CvbvLUirgHo3V87swHotvkUBi_Or-wbAnFmHPebRbMZmrLoyUfVKH6tH-P9g6DF1UY-bybDWv6uyvg5wv3BK_aMbvM1jVI9roU5iO-cTGiFi8Pjhb0hTEPm2U10qNt7AHwdNxXYSOlzUbrVXxcDRLQ0F-0Ut7nUbVAc5ysEL5MriFi1Xxk-RLw" alt="Vịnh Hạ Long &amp; Quần Đảo Cát Bà" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#1b4332]/90 backdrop-blur-sm text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified</span> UNESCO Kép
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T3 - T11
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Quảng Ninh - Hải Phòng</span>
+<span class="font-mono">20.9101° B, 107.1839° Đ</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Vịnh Hạ Long &amp; Quần Đảo Cát Bà
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Di sản thiên nhiên thế giới liên tỉnh đầu tiên của Việt Nam, tổ hợp vịnh biển karst nhiệt đới ngập nước tráng lệ bậc nhất địa cầu.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Kỳ Quan Thế Giới</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 2: Côn Đảo Huyền Thoại -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida/AEtjO1WRGbVVVmee0GnnD57xfOyFDpOgDIDvHtfoiKXbc33adX3Lw0-JJtydc6lzbTKNV-H585VVD4qzpQP8FXXpJ6m-Pv1bx_iFs09sMorr9j_t_Fj9Ph8Vqu53i--bIcwbpYV4rsnFhyb8etJ_vDWwgEf5xDfccwbTxDj3_omOYKPouDeVmgj7i73YGX4tkM9wMZNByic6cmHlIAyLs09XiqbbschQ_hZA2Wy-Qb1arIUtqFvQpAUvYlnJQQ" alt="Côn Đảo Linh Thiêng &amp; Vườn Quốc Gia" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#a73918] text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">military_tech</span> Di Tích Quốc Gia ĐB
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T3 - T9
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Bà Rịa - Vũng Tàu</span>
+<span class="font-mono">8.6834° B, 106.6074° Đ</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Côn Đảo Linh Thiêng &amp; Vườn Quốc Gia
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Quần đảo tiền tiêu mang chứng tích lịch sử anh hùng bất khuất cùng vùng bảo tồn biển có mật độ rùa biển lên bờ đẻ trứng lớn nhất nước.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Tâm Linh &amp; Bảo Tồn Biển</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 3: Đảo Ngọc Phú Quốc -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida/AEtjO1UctDHcN29YAviziFwBNTRL-9P6pS1P8mHe_JUYrOtjY1Kqx4NgzbBlaZjPArvvNRt61uQ8bO-sOe6hg5QFVVndTpn6Kxaflfk5FffMA1MZ8DVK8XJmIfqPsgAbbz_ARiulB09eT45Xlgb1Km79HD2njKMhVQsWclbaWza2HC8LQQHdgAKFIc3rUDmVI7-49WxqqnNAWOgMya4xXwFzBKEYrSiAXepv4VifZ4B3mTUc3EAVq60D2IKvkw" alt="Đảo Ngọc Phú Quốc &amp; Quần Đảo An Thới" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#1b4332]/90 backdrop-blur-sm text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">scuba_diving</span> Rạn San Hô Lớn
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T11 - T4
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Kiên Giang (Vịnh Thái Lan)</span>
+<span class="font-mono">10.2899° B, 103.9840° Đ</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Đảo Ngọc Phú Quốc &amp; Quần Đảo An Thới
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Hòn đảo lớn nhất Việt Nam sở hữu khu dự trữ sinh quyển thế giới, vườn tiêu truyền thống và cụm đảo nhỏ với rạn san hô đa sắc màu.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Hải Đảo Nghỉ Dưỡng</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 4: Đảo Phú Quý -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida/AEtjO1XNdc-jkpJYCyeD3ULe7prj9FnGoKrSZQ3A_Wv0Q7k8WnQmkQVgn_HM1LJ1O0MleMR-yXtkGDn-sCib3LNmMZoFbQ3HTbwmgfa72A9Wmk-Rk-cxGO2psMMStJS-1kzerdOIUPgKWwSTjmOYDhcFeS-xTmRVPwZBkv_5QM7lAnx48lSKnH46zRm3485nI_fJ719cr7qjoT4M3YvF9RJ9ZUZ0lKxRR5OE2QDQqjobNM8Ek9YA64e6ZbasKUg" alt="Đảo Phú Quý (Cù Lao Thu)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#1b4332]/90 backdrop-blur-sm text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">volcano</span> Trầm Tích Núi Lửa
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T3 - T6
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Bình Thuận</span>
+<span class="font-mono">10.5186° B, 108.9486° Đ</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Đảo Phú Quý (Cù Lao Thu)
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Viên ngọc thô giữa trùng khơi Nam Trung Bộ nổi bật với vách đá núi lửa Cao Cát, hồ đá tự nhiên và không khí làng chài mộc mạc.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Hải Đảo Hoang Sơ</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 5: Vịnh Vĩnh Hy & Vườn Quốc Gia Núi Chúa -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida/AEtjO1U84IlHpMqtMUb12PPYnxXDfxXt_8YyD6SOq0b0daEJeRpqIxiS6PCiYPczTbulXrhEgJQCxLBtrnHpTJ12A4ER1FZyp6S6OVEt7cLeCwC_JtPBjOJ8HtYfUmZ0C1DBTOrI5p5YXAZFWI1x1H9qilZYA9gYg1VeF3qnrX68KOV3Nxinbrt2Hz9Wh1Bsi6COJYuXRM7oA7kcc0_TNyc5ezp_EBoFafKcwlw0kGGP6r3oCWmx2LYMa2P7wZg" alt="Vịnh Vĩnh Hy &amp; Núi Chúa" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#1b4332]/90 backdrop-blur-sm text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">eco</span> Khu Sinh Quyển TG
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T3 - T9
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Ninh Hải, Ninh Thuận</span>
+<span class="font-mono">11.7202° B, 109.1925° Đ</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Vịnh Vĩnh Hy &amp; Núi Chúa
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Một trong bốn vịnh biển nguyên sơ đẹp nhất Việt Nam, nơi hệ sinh thái rừng khô hạn bán hoang mạc giáp trực tiếp mặt biển xanh biếc.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Rạn San Hô &amp; Vách Đá</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 6: Kỳ Co - Eo Gió Quy Nhơn -->
+<div class="group bg-surface-container-lowest rounded-xl border border-[#d5e1dc] overflow-hidden hover:shadow-lg transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img src="https://lh3.googleusercontent.com/aida/AEtjO1VVRJjHsOCedZwRgKYdmGG0tAft-O_S_vVEAT1GPC_tx7cjI-xYetgGEi_7GyRTNGkalDdVK8ITNjlZTWd_wJB7fvYdNs1Cvq_-C-Qiahk7zn8A00o8KOGw9gfzSpckzaPZEiQfufMKV9CJ1LJgGWlkMxbQzBJr-CyklDQmhNm31bbK_TWtjAkDYW04jtd396HegBPWGRpsZ3R28f-4prf1ovcbSUD17IFzROLUFO1W8qeqM1DoQKU_Zrw" alt="Eo Gió &amp; Bãi Biển Kỳ Co" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+<div class="absolute top-2.5 left-2.5 bg-[#1b4332]/90 backdrop-blur-sm text-white px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">photo_camera</span> Thắng Cảnh Biển
+                </div>
+<div class="absolute bottom-2.5 right-2.5 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> T3 - T8
+                </div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-center justify-between text-[11px] text-[#5f8676] mb-1">
+<span class="">Nhơn Lý, Quy Nhơn</span>
+<span class="font-mono">13.9247° B, 109.2891° Đ</span>
+</div>
+<h3 class="text-base font-bold text-[#111815] group-hover:text-[#1b4332] transition-colors leading-snug">
+                    Eo Gió &amp; Bãi Biển Kỳ Co
+                  </h3>
+<p class="text-xs text-[#5f8676] line-clamp-2 mt-1.5">
+                    Eo biển lộng gió đẹp nhất miền Trung với con đường uốn lượn ven sườn núi đá và bãi tắm Kỳ Co nước trong thấu đáy.
+                  </p>
+</div>
+<div class="pt-2 border-t border-[#eaf0ee] flex items-center justify-between">
+<span class="text-[11px] text-[#1b4332] font-semibold bg-[#eaf0ee] px-2 py-0.5 rounded">Duyên Hải Miền Trung</span>
+<a class="text-xs font-bold text-[#1b4332] hover:text-[#012d1d] flex items-center gap-1" href="#">
+                    Chi tiết <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- ================= SECTION: TỌA ĐỘ BÍ MẬT (HIDDEN GEMS) ================= -->
+<section class="mt-16 pt-10 border-t border-[#d5e1dc]">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+<div>
+<div class="flex items-center gap-2 text-xs font-bold text-[#fe7952] uppercase tracking-wider mb-1">
+<span class="material-symbols-outlined text-[18px]">diamond</span>
+            Tọa Độ Bí Mật (Hidden Gems Chuyên Khảo)
+          </div>
+<h2 class="text-2xl sm:text-3xl font-black text-[#111815] tracking-tight">
+            Những Tọa Độ Nguyên Sơ Chưa Bị Du Lịch Hóa
+          </h2>
+<p class="text-sm text-[#5f8676] mt-1 max-w-2xl">
+            Các điểm đến yêu cầu tính kỷ luật bảo tồn thiên nhiên cao độ, chỉ dành cho người lữ hành tôn trọng bản địa.
+          </p>
+</div>
+<button class="self-start md:self-auto flex items-center gap-2 bg-[#1b4332] text-white px-4 py-2.5 rounded-lg text-xs font-bold hover:bg-[#153628] transition-all shadow-sm">
+<span class="">Xem Tất Cả 18 Hidden Gems</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Hidden Gem 1: Thảo nguyên Sam Sĩ Hưng Yên bản Lìm Mông -->
+<div class="bg-surface-container-low border border-[#d5e1dc] rounded-xl p-5 hover:border-[#1b4332] transition-all flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between text-xs text-[#5f8676] mb-2 font-mono">
+<span class="bg-surface px-2 py-0.5 rounded text-[#1b4332] font-semibold font-sans">Lai Châu</span>
+<span class="">22.189° B, 103.541° Đ</span>
+</div>
+<h4 class="text-base font-bold text-[#111815] mb-2">Cao Nguyên Rừng Rêu Tà Liên Sơn</h4>
+<p class="text-xs text-[#5f8676] leading-relaxed">
+              Khu rừng cổ tích phủ đầy rêu phong nghìn năm trên độ cao 2.996m, nơi sương mù giăng kín các cành cây cổ thụ quanh năm.
+            </p>
+</div>
+<div class="pt-4 mt-4 border-t border-[#d5e1dc] flex items-center justify-between text-xs">
+<span class="text-[#a73918] font-semibold">Trekking nguyên sinh</span>
+<span class="font-bold text-[#1b4332]">Mùa đẹp: T11 - T3</span>
+</div>
+</div>
+<!-- Hidden Gem 2: Đảo Hòn Cau Bình Thuận -->
+<div class="bg-surface-container-low border border-[#d5e1dc] rounded-xl p-5 hover:border-[#1b4332] transition-all flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between text-xs text-[#5f8676] mb-2 font-mono">
+<span class="bg-surface px-2 py-0.5 rounded text-[#1b4332] font-semibold font-sans">Tuy Phong, Bình Thuận</span>
+<span class="">11.229° B, 108.835° Đ</span>
+</div>
+<h4 class="text-base font-bold text-[#111815] mb-2">Đảo Hòn Cau (Cù Lao Câu)</h4>
+<p class="text-xs text-[#5f8676] leading-relaxed">
+              Hòn đảo cô độc giữa biển xanh ngắt được tạo thành từ hàng triệu khối đá hoa cương xếp chồng kỳ bí với khu bảo tồn san hô ngầm nghiêm ngặt.
+            </p>
+</div>
+<div class="pt-4 mt-4 border-t border-[#d5e1dc] flex items-center justify-between text-xs">
+<span class="text-[#a73918] font-semibold">Zero-waste Island</span>
+<span class="font-bold text-[#1b4332]">Mùa đẹp: T2 - T7</span>
+</div>
+</div>
+<!-- Hidden Gem 3: Làng Cổ Phước Tích -->
+<div class="bg-surface-container-low border border-[#d5e1dc] rounded-xl p-5 hover:border-[#1b4332] transition-all flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between text-xs text-[#5f8676] mb-2 font-mono">
+<span class="bg-surface px-2 py-0.5 rounded text-[#1b4332] font-semibold font-sans">Phong Điền, Thừa Thiên Huế</span>
+<span class="">16.643° B, 107.291° Đ</span>
+</div>
+<h4 class="text-base font-bold text-[#111815] mb-2">Làng Cổ Phước Tích Hơn 500 Năm</h4>
+<p class="text-xs text-[#5f8676] leading-relaxed">
+              Ngôi làng cổ ven sông Ô Lâu lưu giữ nguyên vẹn hệ thống nhà rường cổ truyền thống, lò gốm tiến vua và rặng cây di sản hàng thế kỷ.
+            </p>
+</div>
+<div class="pt-4 mt-4 border-t border-[#d5e1dc] flex items-center justify-between text-xs">
+<span class="text-[#a73918] font-semibold">Di Tích Quốc Gia</span>
+<span class="font-bold text-[#1b4332]">Mùa đẹp: Quanh năm</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive CTA: Lập Lịch Trình Di Sản Cá Nhân Hóa -->
+<section class="mt-14 bg-gradient-to-r from-[#012d1d] to-[#1b4332] text-white rounded-2xl p-6 sm:p-10 shadow-lg relative overflow-hidden">
+<div class="relative z-10 max-w-2xl space-y-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#a5d0b9]/20 text-[#a5d0b9] border border-[#a5d0b9]/30">
+          Công Cụ Lộ Trình Thông Minh
+        </span>
+<h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight">
+          Bạn Muốn Kết Hợp Văn Hóa, Núi Non &amp; Biển Đảo Trong Một Chuyến Đi?
+        </h3>
+<p class="text-xs sm:text-sm text-[#c1c8c2] leading-relaxed">
+          Sử dụng thuật toán bản đồ chuyên khảo để tính toán cung đường tối ưu theo mùa, độ dốc địa hình và chi phí thực địa thực tế xuyên suốt dải đất hình chữ S.
+        </p>
+<div class="pt-2 flex flex-wrap gap-3">
+<button class="bg-white text-[#012d1d] hover:bg-[#f9fbfa] px-5 py-2.5 rounded-lg text-xs font-bold uppercase tracking-wider transition-all shadow-md">
+            Khởi Tạo Lịch Trình 7-14 Ngày
+          </button>
+<button class="bg-[#1b4332]/80 hover:bg-[#1b4332] border border-[#a5d0b9]/40 text-white px-5 py-2.5 rounded-lg text-xs font-semibold transition-all">
+            Xem 12 Tuyến Tiêu Biểu Sẵn Có
+          </button>
+</div>
+</div>
+<div class="absolute right-0 bottom-0 opacity-10 pointer-events-none translate-x-12 translate-y-8">
+<span class="material-symbols-outlined text-[320px]">explore</span>
+</div>
+</section>
+</main>
+<!-- Complete Standard Brand Footer -->
+<footer class="w-full bg-[#012d1d] text-[#c1c8c2] border-t border-[#274e3d] mt-auto">
+<div class="max-w-[1360px] mx-auto px-6 md:px-12 lg:px-20 py-12">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 pb-10 border-b border-[#1b4332]">
+<!-- Brand Info -->
+<div class="lg:col-span-2 space-y-4">
+<div class="flex items-center gap-3 text-white">
+<div class="size-7 text-[#a5d0b9]">
+<svg class="w-full h-full" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z" fill="currentColor" fill-rule="evenodd"></path>
+<path clip-rule="evenodd" d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<span class="text-base font-bold tracking-tight">Cẩm Nang Du Lịch Di Sản Việt</span>
+</div>
+<p class="text-xs text-[#a5d0b9]/80 leading-relaxed max-w-sm">
+            Nền tảng tri thức &amp; bản đồ số hóa di sản văn hóa, thiên nhiên và biển đảo Việt Nam. Xây dựng bởi cộng đồng nghiên cứu thực địa và lữ hành có trách nhiệm.
+          </p>
+<div class="flex items-center gap-3 pt-2 text-[#a5d0b9]">
+<a class="size-8 rounded-full bg-[#1b4332] flex items-center justify-center hover:bg-[#274e3d] transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">public</span>
+</a>
+<a class="size-8 rounded-full bg-[#1b4332] flex items-center justify-center hover:bg-[#274e3d] transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">mail</span>
+</a>
+<a class="size-8 rounded-full bg-[#1b4332] flex items-center justify-center hover:bg-[#274e3d] transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">podcasts</span>
+</a>
+</div>
+</div>
+<!-- Col 2: Nhóm Di Sản -->
+<div class="space-y-3">
+<p class="text-xs font-bold text-white uppercase tracking-wider">Hệ Thống Di Sản</p>
+<ul class="space-y-2 text-xs">
+<li class=""><a class="hover:text-white transition-colors" href="#">Di Sản Thế Giới UNESCO</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Di Tích Quốc Gia Đặc Biệt</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Vườn Quốc Gia &amp; Sinh Quyển</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Di Sản Phi Vật Thể Nhân Loại</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Bảo Vật Quốc Gia Lưu Giữ</a></li>
+</ul>
+</div>
+<!-- Col 3: Tuyến Khảo Cứu -->
+<div class="space-y-3">
+<p class="text-xs font-bold text-white uppercase tracking-wider">Tuyến Khảo Cứu</p>
+<ul class="space-y-2 text-xs">
+<li class=""><a class="hover:text-white transition-colors" href="#">Con Đường Di Sản Miền Trung</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Vòng Cung Tây Bắc - Hoàng Liên</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Hải Trình Biển Đảo Tiền Tiêu</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Không Gian Sử Thi Tây Nguyên</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Hành Trình Sông Nước Nam Bộ</a></li>
+</ul>
+</div>
+<!-- Col 4: Dữ Liệu & Hỗ Trợ -->
+<div class="space-y-3">
+<p class="text-xs font-bold text-white uppercase tracking-wider">Tài Nguyên &amp; API</p>
+<ul class="space-y-2 text-xs">
+<li class=""><a class="hover:text-white transition-colors" href="#">Tải Vector Bản Đồ Số GIS</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Bộ Chuẩn Dữ Liệu Tọa Độ</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Quy Tắc Bảo Tồn Không Dấu Vết</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Đóng Góp Tọa Độ Bản Địa Mới</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Liên Hệ Ban Biên Tập Atlas</a></li>
+</ul>
+</div>
+</div>
+<!-- Bottom Bar -->
+<div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-[#a5d0b9]/70 gap-3">
+<p class="">© 2025 Cẩm Nang Du Lịch Di Sản Việt. Bảo lưu mọi bản quyền tư liệu &amp; bản đồ chuyên khảo.</p>
+<div class="flex items-center gap-6">
+<a class="hover:text-white transition-colors" href="#">Điều khoản tra cứu</a>
+<a class="hover:text-white transition-colors" href="#">Chính sách dữ liệu mở</a>
+<a class="hover:text-white transition-colors" href="#">Bản đồ số định dạng GeoJSON</a>
+</div>
+</div>
+</div>
+</footer>
+
+
+</body></html>
